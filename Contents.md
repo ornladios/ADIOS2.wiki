@@ -3,5 +3,5 @@ Welcome to the ADIOS2 wiki!
 Contents  
 
 - C++11 Coding Guidelines
-    1 
+    1 [Purpose](https://github.com/ornladios/ADIOS2/wiki/Purpose)
 - Contributing on GitHub

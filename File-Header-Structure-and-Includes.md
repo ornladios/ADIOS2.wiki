@@ -2,7 +2,7 @@
  * Distributed under the OSI-approved Apache License, Version 2.0.  See
  * accompanying file Copyright.txt for details.
  *
- * <a class="tc-tiddlylink tc-tiddlylink-missing" href="#MyClass">MyClass</a>.h
+ * <a class="tc-tiddlylink tc-tiddlylink-missing" href="#MyClass">~MyClass</a>.h
  *
  *  Created on: Apr 21, 2017
  *      Author: John Doe  john.doe@email.com

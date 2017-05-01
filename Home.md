@@ -1,9 +1,9 @@
 Welcome to the ADIOS2 wiki!
 This wiki contains guidelines for the developer community contributing to ADIOS2. The goal is to improve the communication among developers' ideas and source code. 
 
-Contents:  
+Contents:
 
-**ADIOS2 C++11 Coding Guidelines  **
+**ADIOS2 C++11 Coding Guidelines**
   
     - [Overview](https://github.com/ornladios/ADIOS2/wiki/Purpose)  
     - [Clang Format Text Style](https://github.com/ornladios/ADIOS2/wiki/Clang-Format-Text-Style)  

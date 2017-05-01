@@ -4,7 +4,6 @@ This wiki contains guidelines for the developer community contributing to ADIOS2
 Contents:
 
 **ADIOS2 C++11 Coding Guidelines**
-  
     - [Overview](https://github.com/ornladios/ADIOS2/wiki/Purpose)  
     - [Clang Format Text Style](https://github.com/ornladios/ADIOS2/wiki/Clang-Format-Text-Style)  
     - [Variables scope, Functions, and Namespaces](https://github.com/ornladios/ADIOS2/wiki/Variables-Scope,-Functions,-and-Namespaces)

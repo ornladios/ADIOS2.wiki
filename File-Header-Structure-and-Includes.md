@@ -1,4 +1,4 @@
-<ol><li><strong>License header:</strong> All files start with the ADIOS2 Apache license header, file name, creation date,  and author. Contact information is encouraged. <ul><li><pre style="border: 0;"><code> /*
+<ol><li><strong>License header:</strong> All files start with the ADIOS2 Apache license header, file name, creation date,  and author. Contact information is encouraged. <ul><li><pre style="border: 0;"><code> /**
  * Distributed under the OSI-approved Apache License, Version 2.0.  See
  * accompanying file Copyright.txt for details.
  *

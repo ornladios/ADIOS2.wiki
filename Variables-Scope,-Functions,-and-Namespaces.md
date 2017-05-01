@@ -35,13 +35,13 @@ class  Derived :  public  Base
   
  //not obvious, could be float or double   
  auto  height = 2.5;  
-  
+    
  // not obvious, type of m_Weights not known  
  auto &amp; weights = myClass.m_Weights;  
 </code></pre></li></ul></li><li><code>Do</code>: use primitive or STL types for clarity, rules for  const  and references &amp; apply. Use  auto  for iterators.<ul><li><pre style="border :0"><code>const unsigned int  rank = 1;
  double  height = 2.5;  
 
- std::vector<double> &amp; weights = myClass.m_Weights;  
+ std::vector&lt;double&gt; &amp; weights = myClass.m_Weights;  
   
  // OK, the STL find function returns an iterator    
  auto  itMap = myMap.find(&quot;myName&quot;); 

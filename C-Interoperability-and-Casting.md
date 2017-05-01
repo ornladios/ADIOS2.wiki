@@ -14,4 +14,4 @@ std::cout  &lt;&lt; &quot;2^5 = &quot; &lt;&lt; powerOfTwo &lt;&lt; &quot;\n&quo
 <ul><li>C++ API is deprecated or not fully supported libraries ( <em>e.g.</em> MPI, CUDA_C, PETSc )</li><li>POSIX functionality <em>e.g.</em> unistd.h </li></ul></li><li>Language Interoperability is required
 <ul><li>C++ –&gt; C —&gt; Fortran </li><li>C++ –&gt; C —&gt; JNI —&gt; Java</li></ul></li></ul></li>
 
-<li><strong>Casting:</strong> use C++11 style casting: static_cast, dynamic_cast, reinterpret_cast instead of ( Type ) C style.<ul><li><code>Don't</code> <ul><li><pre style="border: 0;"><code> ( int ) foo;</code></pre></li></ul></li><li><code>Do</code> <ul><li><pre style="border: 0;"><code>  static_cast&lt;   int   &gt;  ( foo );</code></pre></li></ul></li></ul></li></ol>
+<li><strong>Casting:</strong> use C++11 style casting: static_cast, dynamic_cast, reinterpret_cast when corresponding instead of ( Type ) C style.<ul><li><code>Don't</code> <ul><li><pre style="border: 0;"><code> ( int ) foo;</code></pre></li></ul></li><li><code>Do</code> <ul><li><pre style="border: 0;"><code>  static_cast&lt;   int   &gt;  ( foo );</code></pre></li></ul></li></ul></li></ol>

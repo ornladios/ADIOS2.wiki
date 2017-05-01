@@ -20,8 +20,8 @@
 <strong>Include guards:</strong> all headers must have include guards to prevents name conflict. These are place right after the license and at the end of the file. The adopted format includes the relative path in ADIOS. For example, file  adios2/engine/bp/BPFileWriter.h  will contain the following include guards:<ol><li><ul><li><pre style="border: 0;"><code>
  #ifndef  ADIOS2_ENGINE_BP_BPFILEWRITER_H_
  #define  ADIOS2_ENGINE_BP_BPFILEWRITER_H_<br><br>
-...//File contents
-
+//File contents...
+  
 //End of file
  #endif    // end of ADIOS2_ENGINE_BP_BPFILEWRITER_H_    
 </code></pre></li></ul></li></ol></li><li>

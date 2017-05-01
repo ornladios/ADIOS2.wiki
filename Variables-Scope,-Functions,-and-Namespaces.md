@@ -39,13 +39,11 @@ class  Derived :  public  Base
  // not obvious, type of m_Weights not known  
  auto &amp; weights = myClass.m_Weights;  
 </code></pre></li></ul></li><li><code>Do</code>: use primitive or STL types for clarity, rules for  const  and references &amp; apply. Use  auto  for iterators.<ul><li><pre style="border :0"><code>const unsigned int  rank = 1;  
-  
  double  height = 2.5;  
-  
  std::vector&lt;double&gt; &amp; weights = myClass.m_Weights;  
     
  // OK, the STL find function returns an iterator    
  auto  itMap = myMap.find(&quot;myName&quot;); 
 </code></pre></li></ul></li></ul></li><li>
 
-<strong>Passing variables:</strong> Always pass by value primitives ( const int ,  double  ), short  std::string  (&lt;= 15 characters), and STL iterators if a copy is needed. The latter doesn't apply when the original value needs to be changed beyond the scope of a function. For larger objects, pass by reference (  ADIOS <strong>&amp;</strong> adios,  std::vector &lt; std::string &gt;<strong>&amp;</strong> names ). These rules also apply to the  auto  keyword.</li></ol>
+<strong>Passing variables:</strong> Always pass by value primitives ( const int ,  double  ), short  std::string  (&lt;= 15 characters), and STL iterators if a copy is needed. The latter doesn't apply when the original value needs to be changed beyond the scope of a function. For larger objects, pass by reference (  ADIOS <strong>&amp;</strong> adios,  std::vector &lt; std::string &gt;<strong>&amp;</strong> names ). These rules also apply to the  auto  keyword.</li></ol>2

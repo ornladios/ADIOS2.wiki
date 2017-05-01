@@ -9,6 +9,6 @@
 const double   height = GetHeight();
 </code></pre></li></ul></li></ul></li>
 
-<li>Use const in function arguments passed by value or references if the state of the argument is not changed inside that function. It doesn't matter if the original variable is non-const.<ul><li><code>Example:</code><ul><li><pre style="border: 0;"><code> double  foo = F();
+<li>Use const in function arguments passed by value or references if the state of the argument is not changed inside that function. It doesn't matter if the original variable is non-const.<ul><li><code>Example:</code><ul><li><pre style="border: 0;"><code>double  foo = F();
 WriteFoo( foo );   // from <strong>WriteFoo( const double foo );</strong> not <strong>WriteFoo( double foo );</strong>  
 </code></pre></li></ul></li></ul></li></ol>

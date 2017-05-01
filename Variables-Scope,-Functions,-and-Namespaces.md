@@ -7,7 +7,7 @@ rank = SomeIntFunction( );
 
 <strong>Functions:</strong> start with an upper case letter.<ul><li><pre style="border :0"><code>void  <strong>Transform</strong>( int  myNumber );</code></pre></li><li><pre style="border :0"><code>std::string  <strong>GetStreamName</strong>( const Stream &amp; stream );</code></pre></li></ul></li><li>
 
-<strong>Lambda functions:</strong> use hungarian notation with prefix <strong>lf_</strong> in the function name:<ul><li><pre style="border :0"><code> auto  <strong>lf_SetValue</strong> = [ ]( const double  value )
+<strong>Lambda functions:</strong> use hungarian notation with prefix <strong>lf_</strong> in the function name:<ul><li><pre style="border :0"><code>auto  <strong>lf_SetValue</strong> = [ ]( const double  value )
 {
 ...
 };
@@ -39,4 +39,4 @@ class  Derived :  public  Base
  auto  itMap = myMap.find(&quot;myName&quot;); // OK, the STL find function returns an iterator  
 </code></pre></li></ul></li></ul></li><li>
 
-<strong>Passing variables:</strong> Always pass by value primitives (  const int ,  double  ), short  std::string  (&lt;= 15 characters), and STL iterators if a copy is needed. The latter doesn't apply when the original value needs to be changed beyond the scope of a function. For larger objects, pass by reference (  ADIOS <strong>&amp;</strong> adios,  std::vector &lt; std::string &gt;<strong>&amp;</strong> names ). These rules also apply to the  auto  keyword.</li></ol>
+<strong>Passing variables:</strong> Always pass by value primitives ( const int ,  double  ), short  std::string  (&lt;= 15 characters), and STL iterators if a copy is needed. The latter doesn't apply when the original value needs to be changed beyond the scope of a function. For larger objects, pass by reference (  ADIOS <strong>&amp;</strong> adios,  std::vector &lt; std::string &gt;<strong>&amp;</strong> names ). These rules also apply to the  auto  keyword.</li></ol>

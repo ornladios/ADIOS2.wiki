@@ -27,7 +27,7 @@
  #endif    // end of ADIOS2_ENGINE_BP_BPFILEWRITER_H_    
 </code></pre></li></ul></li></ol></li><li>
 
-<strong>Document includes:</strong>  list header components used in the code if header is not self-explanatory<ul><li>Example:</li></ul><ol><li><ul><li><pre style="border: 0;"><code> #include   &lt;vector&gt;    //self-explanatory, no comment needed
+<strong>Document includes:</strong>  list header components used in the code if header is not self-explanatory<ul><li>Example:</li></ul><ol><li><ul><li><pre style="border: 0;"><code>#include   &lt;vector&gt;    //self-explanatory, no comment needed
  #include   &lt;utility&gt;    //std::pair  
  #include   &lt;stdexcept&gt;  //std::invalid_argument  
 </code></pre></li></ul></li></ol></li></ol>

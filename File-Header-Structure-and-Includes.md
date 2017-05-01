@@ -24,7 +24,7 @@
  #include   &lt;utility&gt;    //std::pair  
  #include   &lt;stdexcept&gt;  //std::invalid_argument  
  #include   &lt;map&gt;    
-</code></pre></li></ul></li></ol></li></ol>
+</code></pre></li></ul></li></ol></li>
 
 <li><strong>Header include organization:</strong> Use the following ordering for the included headers: Example for file  ClassName.cpp  :<ol><li>Corresponding header:  ClassName.h </li><li>System C/POSIX Headers <em>e.g.</em> unistd.h, sys/ipc.h</li><li>C++ versions of system C headers <em>e.g.</em> cstdlib, cstring</li><li>System C++ headers  <em>e.g.</em> vector, map</li><li>Other library headers <em>e.g.</em> boost, zfp, bzip2, thrust</li><li>Other headers from this library <em>e.g</em> &quot;adiosFunctions.h&quot;</li></ol><ul><li>Example:</li></ul><ol><li><ul><li><pre style="border: 0;"><code> #include   &quot;ClassName.h&quot; 
 </code></pre></li><li><pre style="border: 0;"><code> #include   &lt;unistd.h&gt;     // write, close  
@@ -35,3 +35,4 @@
  #include   &lt;zfp.h&gt; 
 </code></pre></li><li><pre style="border: 0;"><code> #include   &quot;adiosFunctions.h&quot;     // IsLittleEndian  
 </code></pre></li></ul></li>
+</ol>

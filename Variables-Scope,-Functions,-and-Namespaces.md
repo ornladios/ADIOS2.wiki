@@ -19,7 +19,7 @@ rank = SomeIntFunction( );
 };
 </code></pre></li></ul></li><li><code>Do</code><ul><li><pre style="border :0"><code>namespace adios 
 {
-
+  
 class  Derived :  public  Base 
 { 
 ...
@@ -28,12 +28,12 @@ class  Derived :  public  Base
 }   // end namespace adios  
 </code></pre></li></ul></li></ul></li><li>
 
-<strong>using namespace:</strong> avoid the &quot; using namespace  foo&quot; clause, instead use the namespace explicitly. This prevents name conflict and allows identifying the function/variable source. Use the namespace adios in all developed code.<ul><li>Exception: fixed size integers in ADIOSTypes.h (<em>e.g.</em>  uint_64_t  ), no need for the namespace std::</li><li><code>Don't</code><ul><li><pre style="border :0"><code> using namespace  std;
+<strong>using namespace:</strong> avoid the &quot; using namespace  foo&quot; clause, instead use the namespace explicitly. This prevents name conflict and allows identifying the function/variable source. Use the namespace adios in all developed code.<ul><li>Exception: fixed size integers in ADIOSTypes.h (<em>e.g.</em>  uint_64_t  ), no need for the namespace std::</li><li><code>Don't</code><ul><li><pre style="border :0"><code>using namespace  std;
 ...
- cout  &lt;&lt; &quot;My message here\n&quot;;</code></pre></li></ul></li><li><code>Do</code><ul><li><pre style="border :0"><code>std:: cout  &lt;&lt; &quot;My message here\n&quot;;</code></pre></li></ul></li></ul></li><li> <strong>auto</strong>  <strong>keyword</strong>: it must not interfere with understanding the logic of the code (don't abuse its use). <ul><li><code>Don't</code>: replace primitive or STL types<ul><li><pre style="border :0"><code> auto  rank = 1;    // not obvious, could be short, int, unsigned int  
+ cout  &lt;&lt; &quot;My message here\n&quot;;</code></pre></li></ul></li><li><code>Do</code><ul><li><pre style="border :0"><code>std:: cout  &lt;&lt; &quot;My message here\n&quot;;</code></pre></li></ul></li></ul></li><li> <strong>auto</strong>  <strong>keyword</strong>: it must not interfere with understanding the logic of the code (don't abuse its use). <ul><li><code>Don't</code>: replace primitive or STL types<ul><li><pre style="border :0"><code>auto  rank = 1;    // not obvious, could be short, int, unsigned int  
  auto  height = 2.5;    //not obvious, could be float or double 
  auto &amp; weights = myClass.m_Weights;  // not obvious, type of m_Weights not known 
-</code></pre></li></ul></li><li><code>Do</code>: use primitive or STL types for clarity, rules for  const  and references &amp; apply. Use  auto  for iterators.<ul><li><pre style="border :0"><code> const unsigned int  rank = 1;
+</code></pre></li></ul></li><li><code>Do</code>: use primitive or STL types for clarity, rules for  const  and references &amp; apply. Use  auto  for iterators.<ul><li><pre style="border :0"><code>const unsigned int  rank = 1;
  double  height = 2.5;
  std::vector &amp; weights = myClass.m_Weights;
  auto  itMap = myMap.find(&quot;myName&quot;); // OK, the STL find function returns an iterator  

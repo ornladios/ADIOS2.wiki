@@ -3,5 +3,5 @@
 Objectives:
 <h3 class=""><code>Collaboration</code></h3><ul><li>Make your work easy to understand and share</li><li>Allocate more time for discussion and pathfinding rather than understanding developers' coding</li><li>Expan
 d developers and users base</li></ul><h3 class=""><code>Execution</code></h3><ul><li>Execute new ideas faster by using features already in the language</li></ul><h3 class=""><code>Quality</code></h3><ul><li>Impro
-ve quality of final software product: reduce potential security risks (segmentation faults, memory leaks, overflows)</li></ul>
+ve quality of final software product: reduce potential security risks (segmentation faults, memory leaks and overflows)</li></ul>
 </p>

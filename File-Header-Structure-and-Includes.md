@@ -12,8 +12,7 @@
  #include   &lt;sys/ipc.h&gt;     // key_t  
 </code></pre></li><li><pre style="border: 0;"><code> #include   &lt;vector&gt; 
  #include   &lt;new&gt;     // std::bad_alloc  
-</code></pre></li><li><pre style="border: 0;"><code>
- #include   &lt;bzip2.h&gt; 
+</code></pre></li><li><pre style="border: 0;"><code>#include   &lt;bzip2.h&gt; 
  #include   &lt;zfp.h&gt; 
 </code></pre></li><li><pre style="border: 0;"><code>
  #include   &quot;adiosFunctions.h&quot;     // IsLittleEndian  

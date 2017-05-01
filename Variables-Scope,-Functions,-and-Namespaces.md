@@ -32,10 +32,8 @@ class  Derived :  public  Base
 ...
  cout  &lt;&lt; &quot;My message here\n&quot;;</code></pre></li></ul></li><li><code>Do</code><ul><li><pre style="border :0"><code>std:: cout  &lt;&lt; &quot;My message here\n&quot;;</code></pre></li></ul></li></ul></li><li> <strong>auto</strong>  <strong>keyword</strong>: it must not interfere with understanding the logic of the code (don't abuse its use). <ul><li><code>Don't</code>: replace primitive or STL types<ul><li><pre style="border :0"><code> // not obvious, could be short, int, unsigned int  
  auto  rank = 1;  
-  
  //not obvious, could be float or double   
  auto  height = 2.5;  
-    
  // not obvious, type of m_Weights not known  
  auto &amp; weights = myClass.m_Weights;  
 </code></pre></li></ul></li><li><code>Do</code>: use primitive or STL types for clarity, rules for  const  and references &amp; apply. Use  auto  for iterators.<ul><li><pre style="border :0"><code>const unsigned int  rank = 1;  

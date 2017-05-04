@@ -84,7 +84,9 @@ int main(int argc, char *argv[])
 
     try
     {
-        // Create variable objects with name, and dimensions for I/O
+        // Create variable objects for I/O
+        // 1st argument: unique variable name
+        // 2nd, 3rd, 4th arguments: vectors of global dimensions, offsets and count    
         adios::Variable<double> &ioMyDoubles = 
                adios.DefineVariable<double>("myDoubles", {Nx});
         //can simplify with auto keyword
@@ -97,7 +99,8 @@ int main(int argc, char *argv[])
                adios.DefineVariable<float>("myMatrix2", {rows, columns});
 
         // Define method for engine creation, it is basically I/O user Settings.
-        // default method type is BPFileWriter
+        // 1st argument: unique method name
+        // 2nd argument: method type: default is BPFileWriter if not passed
         adios::Method &bpWriterSettings = adios.DeclareMethod("BPFiles");
         // SetParameters and AddTransport can have as many arguments as
         // required. They can be set at runtime 
@@ -110,7 +113,10 @@ int main(int argc, char *argv[])
                                       "have_metadata_file=no");
 
         // Open returns an object derived from the base Engine class based
-        // In this example it returns a BPFileWriter object we call bpWriter
+        // 1st argument: bp directory name 
+        // 2nd argument: mode "w" or "write"
+        // 3rd argument: existing Method reference with user I/O Settings
+        // In this example a BPFileWriter object is returned (we call it bpWriter)
         auto bpWriter = adios.Open("myDoubles.bp", "w", bpWriterSettings);
 
         // verify that bpWriter is valid

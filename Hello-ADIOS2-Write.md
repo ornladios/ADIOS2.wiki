@@ -72,7 +72,8 @@ int main(int argc, char *argv[])
     try
     {
         // Create variable objects with name, and dimensions for I/O
-        adios::Variable<double> &ioMyDoubles = adios.DefineVariable<double>("myDoubles", {Nx});
+        adios::Variable<double> &ioMyDoubles = 
+               adios.DefineVariable<double>("myDoubles", {Nx});
         //can simplify with auto keyword
         //auto &ioMyDoubles = adios.DefineVariable<double>("myDoubles", {Nx});
 
@@ -83,12 +84,17 @@ int main(int argc, char *argv[])
                adios.DefineVariable<float>("myMatrix2", {rows, columns});
 
         // Define method for engine creation, it is basically I/O user Settings.
-        // The Method SetParameters and AddTransport can be set at runtime 
-        // with the XML config file
         // default method type is BPFileWriter
         adios::Method &bpWriterSettings = adios.DeclareMethod("BPFiles");
-        bpWriterSettings.SetParameters("profile_units=mus", "num_threads=4", "max_buffer_size=400Mb");
-        bpWriterSettings.AddTransport("File", "profile_units=mus","have_metadata_file=no");
+        // SetParameters and AddTransport can have as many arguments as
+        // required. They can be set at runtime 
+        // with the XML config file
+        bpWriterSettings.SetParameters("profile_units=mus", 
+                                       "num_threads=4", 
+                                       "max_buffer_size=400Mb");
+        bpWriterSettings.AddTransport("File", 
+                                      "profile_units=mus",
+                                      "have_metadata_file=no");
 
         // Open returns an object derived from the base Engine class based
         // In this example it returns a BPFileWriter object

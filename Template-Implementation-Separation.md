@@ -1,7 +1,7 @@
 ADIOS2 classes separate declarations from their implementation.  Typically this is done by having a separate .h and .cpp file,  however it get's more complicated when templates are involved. Template separation is beneficial for mainly 3 reasons:
-1. Cleaner code interface and component separation.
-2. Reduce compile times when inlining doesn't produce any benefits (bottleneck is not in calling the template function).
-3. Limit the scope of the acceptable template types via explicit template specialization in compiled object (*.o) files.  
+1. <strong>Cleaner code interface</strong>: separate declaration from implementation (definition).
+2. <strong>Reduce compile times</strong>: same effects as non-template functions when inlining doesn't produce any benefits (bottleneck is not in calling the template function).
+3. <strong>Limit types scope</strong>: via explicit template implementation and specialization in compiled object (*.o) files.  
 
 To maintain the distinct separation between template definition and implementation in ADIOS2, we use explicit instantiation with 4 different source file types:
 * ```ClassName.h```

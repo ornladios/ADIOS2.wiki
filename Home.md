@@ -25,4 +25,4 @@ This wiki contains guidelines for the developer community contributing to ADIOS2
   
 - **[Contributing on GitHub](https://github.com/ornladios/ADIOS2/wiki/ADIOS2-Contributing-on-GitHub)**
     - [Setting your Local Repository](https://github.com/ornladios/ADIOS2/wiki/Setting-your-Local-Repository)
-    - [Submitting Changes]()
+    - [Submitting Changes](https://github.com/ornladios/ADIOS2/wiki/Submitting-Changes)

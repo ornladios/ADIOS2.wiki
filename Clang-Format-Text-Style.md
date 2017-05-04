@@ -7,13 +7,12 @@
 <li><strong>Naming:</strong> Use meaningful English words, well-known acronyms (MPI, XML, CFD, GMRES, etc.), or well-known short names (Config, Comm, 2D, 3D).
     <ul>
     <li>Examples: <strong>timeInitial</strong> instead of <strong>tIni</strong>, or <strong>work</strong> instead    of <strong>wrk</strong></li>
-    <li>One Exception: when redefining long types with the keyword  using  some mnemonics and short names is allowed, always document scope. </li>
-    <li>
+    <li>One Exception: when redefining long types with the keyword  using  some mnemonics and short names is allowed, always document scope.
 
-        ```cpp  
+```cpp  
         // local 2D Vector of doubles  
         using std::vector<std::vector<double>> = vDouble2D;
-        ```
+```
    </li>
    </ul>
 

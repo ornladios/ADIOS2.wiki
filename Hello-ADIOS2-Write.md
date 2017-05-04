@@ -1,4 +1,12 @@
 From ```ADIOS2/examples/hello/bpWriter/helloBPWriter.cpp```. Self-documented Write example.
+After compiling with CMake in the chose build directory execute:
+```
+$ cd ./bin 
+$ mpirun -n 8 helloBPWriter.exe
+$ ls myDoubles.bp/
+myDoubles.bp.0  myDoubles.bp.2  myDoubles.bp.4  myDoubles.bp.6  profiling.log
+myDoubles.bp.1  myDoubles.bp.3  myDoubles.bp.5  myDoubles.bp.7
+```
 
 ```cpp
 /*

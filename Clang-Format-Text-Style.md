@@ -18,13 +18,13 @@ using std::vector<std::vector<double>> = vDouble2D;
 
 <li><strong>Avoid underscores:</strong> adds unnecessary length. Reserve it for prefixes of special cases (see class members and lambda functions). Use upper case letters instead.
     <ul>
-    <li><code>Don't</code>
+    <li> Don't
 
 ```cpp
 std::vector<std::vector<<double>> this_is_my_very_very_long_two_dimensional_vector_name;
 ``` 
     </li>
-    <li><code>Do</code>
+    <li> Do
 
 ```cpp
 std::vector<std::vector<<double>> thisIsMyVeryVeryLongTwoDimensionalVectorName;

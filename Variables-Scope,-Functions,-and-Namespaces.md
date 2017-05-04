@@ -6,38 +6,38 @@
     ```
 
 2. <strong>Variable declaration:</strong> declare variables right when they are needed, not at the beginning (_e.g._ avoid Fortran style) of a section of code. 
-    * Don't
+    * _Don't_
       ```cpp 
       int  rank;
       // ...Many lines of code 
       rank = Foo( );
       ```
-    * Do
+    * _Do_
       ```cpp 
       int  rank = Foo( );
       ```
 
 3. <strong>Function naming:</strong> start with an upper case letter.
-    * Don't
+    * _Don't_
       ```cpp 
       void set_transform( const int myNumber );
       std::string getStreamName( const Stream &stream );
       ```
-    * Do
+    * _Do_
       ```cpp 
       void SetTransform( const int myNumber );
       std::string GetStreamName( const Stream &stream );
       ```
 
 4. <strong>Lambda functions naming:</strong> use hungarian notation with the prefix <strong>lf_</strong> 
-    * Don't
+    * _Don't_
       ```cpp 
       auto SetValue = [ ]( const double value )
       {
          ...
       };
       ```
-    * Do
+    * _Do_
       ```cpp 
       auto lf_SetValue = [ ]( const double value )
       {
@@ -46,14 +46,14 @@
       ```
 
 5. <strong>adios namespace:</strong> all code must be enclosed in the namespace adios.
-    * Don't
+    * _Don't_
       ```cpp 
       class  Derived :  public  Base 
       { 
           ...
       };
       ```
-    * Do
+    * _Do_
       ```cpp 
       namespace adios 
       {

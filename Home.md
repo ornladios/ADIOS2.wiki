@@ -12,7 +12,7 @@ This wiki contains guidelines for the developer community contributing to ADIOS2
        - Real-time wide area networks
        - HDF5 Interoperability
        - Staging
-   -Language Bindings
+   - Language Bindings
        - C
        - Fortran
        - Python

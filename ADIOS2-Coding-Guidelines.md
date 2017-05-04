@@ -4,7 +4,7 @@ This wiki page contains coding guidelines that all developers must follow as sta
 - ```Collaboration```
     - Make your work easy to understand and share among members of the ADIOS2 community
     - Allocate more time for path-finding new functionality and performance improvements rather than understanding developers' coding styles
-    - Expand developers and users base
+    - Expand developers and users base by building a standardized and attractive infrastructure
 
 - ```Execution```
     - Translate new research ideas into production by reusing features already in the C++11 standard or in the ADIOS2 infrastructure

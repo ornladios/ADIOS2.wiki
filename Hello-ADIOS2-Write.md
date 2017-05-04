@@ -75,11 +75,15 @@ int main(int argc, char *argv[])
         //can simplify with auto keyword
         //auto &ioMyDoubles = adios.DefineVariable<double>("myDoubles", {Nx});
 
-        adios::Variable<float> &ioMyMatrix = adios.DefineVariable<float>("myMatrix", {rows, columns});
-        adios::Variable<float> &ioMyMatrix2 = adios.DefineVariable<float>("myMatrix2", {rows, columns});
+        adios::Variable<float> &ioMyMatrix = 
+               adios.DefineVariable<float>("myMatrix", {rows, columns});
+        
+        adios::Variable<float> &ioMyMatrix2 = 
+               adios.DefineVariable<float>("myMatrix2", {rows, columns});
 
         // Define method for engine creation, it is basically I/O user Settings.
-        // The Method SetParameters and AddTransport can be set at runtime with the XML config file
+        // The Method SetParameters and AddTransport can be set at runtime 
+        // with the XML config file
         // default method type is BPFileWriter
         adios::Method &bpWriterSettings = adios.DeclareMethod("BPFiles");
         bpWriterSettings.SetParameters("profile_units=mus", "num_threads=4", "max_buffer_size=400Mb");
@@ -89,7 +93,7 @@ int main(int argc, char *argv[])
         // In this example it returns a BPFileWriter object
         auto bpWriter = adios.Open("myDoubles.bp", "w", bpWriterSettings);
 
-        ///verify that bpWriter is valid
+        // verify that bpWriter is valid
         if (bpWriter == nullptr)
         {
             throw std::ios_base::failure("ERROR: couldn't create bpWriter at Open\n");

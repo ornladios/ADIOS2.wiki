@@ -1,14 +1,58 @@
-<p><strong>Always use  const or  constexpr  (compile-time const) when possible. </strong> Const/constexpr  to the compiler and makes the code more clear to the developers as they express behavior and intention.</p><ol><li>Variables: read-only, value is not expected to change during the scope of the variable and must be defined.
 
-<ul><li><code>Don't</code><ul><li><pre style="border: 0;"><code> const double  height;</code></pre></li><li><pre style="border: 0;"><code> double  weight = 180.5; // use constexpr double weight = 180.5; </code></pre></li><li><pre style="border: 0;"><code> std::string  arg0 =  std::string ( argv[0] );</code></pre></li></ul></li><li><code>Do</code><ul><li><pre style="border: 0;"><code> const double  height = 12 * feet + inches;</code></pre></li><li><pre style="border: 0;"><code> constexpr double  weight = 180.5;</code></pre></li><li><pre style="border: 0;"><code> const std::string  arg0{  std::string ( argv[0] ) };</code></pre></li></ul></li></ul></li>
+1. <strong>Always use  const or constexpr (compile-time const).</strong> Const/constexpr makes the code more clear to the developers, compilers, and users, as they express behavior and intention.
 
-<li>Class member variables: must be known at creation time. They disable empty constructors unless a default value is specified.</li>
 
-<li>Class member functions after arguments: don't change the state of an Object or its members </li><li>Do not use  const  in the returning type of a function. It is meaningless as  const  is established when calling that function. <ul><li><code>Don't</code><ul><li><pre style="border: 0;"><code>const double  GetHeight( );</code></pre></li></ul></li><li><code>Do</code><ul><li><pre style="border: 0;"><code>double  GetHeight( );
-...
-const double   height = GetHeight();
-</code></pre></li></ul></li></ul></li>
+2. <strong>Constant variables: </strong> read-only, value is not expected to change during the scope of the variable and must be assigned at creation.
 
-<li>Use const in function arguments passed by value or references if the state of the argument is not changed inside that function. It doesn't matter if the original variable is non-const.<ul><li><code>Example:</code><ul><li><pre style="border: 0;"><code>double  foo = F();
-WriteFoo( foo );   // from <strong>WriteFoo( const double foo );</strong> not <strong>WriteFoo( double foo );</strong>  
-</code></pre></li></ul></li></ul></li></ol>
+    * _Don't_
+        ```cpp  
+         const double height;
+         double weight = 180.5; 
+         std::string arg0( argv[0] );
+        ```
+    * _Do_
+        ```cpp
+        const double height = 12 * feet + inches;
+        constexpr double weight = 180.5;
+        const std::string arg0( argv[0] );
+        ```
+
+3. <strong>Constant class member variables</strong>: must be defined in all constructors, C++11 allows default values defined in the class declaration in *.h
+
+4. <strong>Const keyword in functions</strong>: use const in class _member_ functions that don't change the state of an object it belongs to or its members. ```const``` is always assigned _after_ the function arguments, never use ```const``` for the returning type of any (member and non-member) function (before function name and arguments). It is meaningless as ```const``` is established when calling that function. 
+
+    * _Don't_
+      ```cpp    
+      class Foo
+      {
+          //issues compiler warnings
+          const double GetHeight( );
+      ```
+
+    * _Do_
+      ```cpp    
+      class Foo
+      {      
+          //GetHeight doesn't modify class members
+          double GetHeight( ) const;
+
+      ...
+      const double height = myFoo.GetHeight();
+      ```
+
+5. <strong>Constant function arguments</strong>: use ``const`` if the state of the argument is not changed inside that function. This is independent if the passed variable is non-const.
+Example:
+      ```cpp
+      double foo = GetFoo( );
+      WriteFoo( foo );
+      ```
+
+    * _Don't_
+      ```cpp
+      void WriteFoo( double foo );  
+      ```
+
+    * _Do_
+      ```cpp
+      void WriteFoo( const double foo );  
+      ```

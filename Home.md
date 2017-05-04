@@ -1,5 +1,5 @@
-Welcome to the ADIOS2 wiki!
-This wiki contains guidelines for the developer community contributing to ADIOS2. The goals are to improve the communication among developers, enhance transition from ideas to reliable source code and testing.
+Welcome to the ADIOS2 wiki!  
+This wiki provides a quick reference guide at ADIOS2 usage and development workflow. The information presented here should complement the User and Developer's Guides.
 
 **Contents:**
 

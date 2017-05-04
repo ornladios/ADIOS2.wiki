@@ -1,15 +1,15 @@
 This wiki page contains coding guidelines that all developers must follow as standard practices in ADIOS 2.0. Contents are always open for corrections, new ideas, and suggestions. Many topics are taken from Stroustrup, Sutter, and Meyers C++11 books, the clang-format documents, and google C++ style guide.
 
 # Objectives
-- ```Collaboration```
+## ```Collaboration```
     - Make your work easy to understand and share among members of the ADIOS2 community
     - Allocate more time for path-finding new functionality and performance improvements rather than understanding developers' coding styles
     - Expand developers and users base by building a standardized and attractive infrastructure
 
-- ```Execution```
+## ```Execution```
     - Translate new research ideas into production by reusing features already in the C++11 standard or in the ADIOS2 infrastructure
 
-- ```Quality```
+## ```Quality```
      - Improve the quality of the final software product: reduce potential security risks (segmentation faults, memory leaks and overflows)  
 
   

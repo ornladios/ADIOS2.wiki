@@ -106,7 +106,8 @@ int main(int argc, char *argv[])
         // required. They can be set at runtime 
         // with the XML config file
         bpWriterSettings.SetParameters("profile_units=mus", 
-                                       "num_threads=4", 
+                                       "num_threads=4",
+                                       "buffer_growth_factor=1.5"
                                        "max_buffer_size=400Mb");
         bpWriterSettings.AddTransport("File", 
                                       "profile_units=mus",

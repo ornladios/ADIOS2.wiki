@@ -5,9 +5,8 @@ This wiki contains guidelines for the developer community contributing to ADIOS2
 
 # Quick Start for the Impatient
    - Compiling with CMake
-   - Hello ADIOS2
-   - Write API Examples
-   - Read API Examples
+   - Hello ADIOS2 Write
+   - Hello ADIOS2 Read
    - Language Bindings: C, Fortran, Python
 
 # Contributing to ADIOS2

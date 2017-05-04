@@ -67,7 +67,7 @@
 
       ```
 
-6. <strong>Avoid the using namespace clause:</strong> use the namespace:: explicitly. This prevents name conflict and allows identifying the function/variable source.<ul><li>
+6. <strong>Avoid the using namespace clause:</strong> use the namespace:: explicitly. This prevents name conflict and allows identifying the function/variable source.
     * Exception: fixed size integers in ADIOSTypes.h (_e.g._  ```uint64_t, uint8_t```), no need for the namespace std::
     * _Don't_
       ```cpp    

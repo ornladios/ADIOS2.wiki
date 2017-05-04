@@ -14,9 +14,10 @@ $ mkdir build
   * `ADIOS_BUILD_EXAMPLES   ` - Build examples
   * `ADIOS_BUILD_TESTING    ` - Build test code
   * `ADIOS_USE_MPI          ` - Enable MPI
-  * `ADIOS_USE_BZip2        ` - Enable BZip2 compression
-  * `ADIOS_USE_ADIOS1       ` - Enable the ADIOS 1.x engine
-  * `ADIOS_USE_DataMan      ` - Enable the DataMan engine
+  * `ADIOS_USE_BZip2        ` - Enable [BZip2](http://www.bzip.org/) compression
+  * `ADIOS_USE_ZFP          ` - Enable [ZFP](https://github.com/LLNL/zfp) compression
+  * `ADIOS_USE_ADIOS1       ` - Enable the [ADIOS 1.x](https://www.olcf.ornl.gov/center-projects/adios/) engine
+  * `ADIOS_USE_DataMan      ` - Enable the DataMan engine for WAN transports
 ```cmake
 $ cd build
 $ cmake -DADIOS_USE_MPI=ON -DADIOS_USE_BZip2=ON ../source

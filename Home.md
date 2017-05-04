@@ -1,5 +1,5 @@
 Welcome to the ADIOS2 wiki!  
-This wiki provides a quick reference guide at ADIOS2 usage and development workflow. The information presented here should complement the User and Developer's Guides.
+This wiki provides a quick introduction to ADIOS2. The examples and development workflows presented here should complement the User and Developer's Guides.
 
 **Contents:**
 

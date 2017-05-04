@@ -1,4 +1,4 @@
-This page illustrates the ADIOS2 simple Write API using ```ADIOS2/examples/hello/bpWriter/helloBPWriter.cpp```.
+This page illustrates the ADIOS2 simple Write API using [ADIOS2/examples/hello/bpWriter/helloBPWriter.cpp](https://github.com/ornladios/ADIOS2/blob/master/examples/hello/bpWriter/helloBPWriter.cpp).
 After [compiling with ADIOS_BUILD_EXAMPLES=ON using CMake](https://github.com/ornladios/ADIOS2/wiki/Compiling-with-CMake) in the chosen build directory execute:
 ```
 $ cd ./bin 

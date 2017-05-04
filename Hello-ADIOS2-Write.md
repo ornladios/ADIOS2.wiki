@@ -1,4 +1,4 @@
-From ```ADIOS2/examples/hello/bpWriter/helloBPWriter.cpp```. Self-documented Write example.
+From ```ADIOS2/examples/hello/bpWriter/helloBPWriter.cpp```.
 After [compiling with ADIOS_BUILD_EXAMPLES=ON using CMake](https://github.com/ornladios/ADIOS2/wiki/Compiling-with-CMake) in the chosen build directory execute:
 ```
 $ cd ./bin 

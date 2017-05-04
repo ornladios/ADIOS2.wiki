@@ -97,13 +97,14 @@ int main(int argc, char *argv[])
                                       "have_metadata_file=no");
 
         // Open returns an object derived from the base Engine class based
-        // In this example it returns a BPFileWriter object
+        // In this example it returns a BPFileWriter object we call bpWriter
         auto bpWriter = adios.Open("myDoubles.bp", "w", bpWriterSettings);
 
         // verify that bpWriter is valid
         if (bpWriter == nullptr)
         {
-            throw std::ios_base::failure("ERROR: couldn't create bpWriter at Open\n");
+            throw std::ios_base::failure("ERROR: couldn't create " 
+                                         "bpWriter at Open\n");
         }        
         
         //Write data from Variable object and user data pointer
@@ -119,7 +120,7 @@ int main(int argc, char *argv[])
             bpWriter->Write<float>( ioMyMatrix2, myMatrix2.data() );
         }
 
-        //Send to Disk and Close, BPFileWriter Engine becomes unreachable 
+        //Send to Disk and Close, bpWriter Engine becomes unreachable 
         bpWriter->Close();
     }
     catch (std::invalid_argument &e)

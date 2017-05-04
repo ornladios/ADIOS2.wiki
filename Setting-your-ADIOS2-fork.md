@@ -1,6 +1,6 @@
 Setup your local repository for development:
 
-0. Get a GitHub account  
+0. Get a GitHub account if you don't have one
 
 1. <strong>Fork the main repository on GitHub</strong>:
      1. Navigate to https://github.com/ornladios/adios2 in your browser.

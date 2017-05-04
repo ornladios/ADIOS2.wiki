@@ -5,7 +5,7 @@ This wiki contains guidelines for the developer community contributing to ADIOS2
 
 # Quick Start for the Impatient
    - [Compiling with CMake](https://github.com/ornladios/ADIOS2/wiki/Compiling-with-CMake)
-   - [Hello ADIOS2 Write]( )
+   - [Hello ADIOS2 Write](https://github.com/ornladios/ADIOS2/wiki/Hello-ADIOS2-Write)
    - Hello ADIOS2 Read
    - Language Bindings: C, Fortran, Python
 

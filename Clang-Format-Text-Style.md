@@ -24,7 +24,7 @@ using std::vector<std::vector<double>> = vDouble2D;
 std::vector<std::vector<<double>> this_is_my_very_very_long_two_dimensional_vector_name;
 ``` 
     </li>
-    <li> Do
+    <li> Do  
 
 ```cpp
 std::vector<std::vector<<double>> thisIsMyVeryVeryLongTwoDimensionalVectorName;
@@ -41,7 +41,7 @@ std::vector<std::vector<<double>> thisIsMyVeryVeryLongTwoDimensionalVectorName;
     typedef std::vector<std::vector<std::map<std::string, double>>> MapIn2DVector; 
     ```
     </li>
-    <li> Do
+    <li> Do  
 
     ```cpp   
     using std::vector<std::vector<std::map<std::string, double>>> = MapIn2DVector; 

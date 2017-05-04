@@ -53,7 +53,7 @@ $ git push -f
 2. You should see a message at the top that informs you of your recently pushed branch, something like: `<your-topic-branch-name> (2 minutes ago)`.  On the right side, select the `[Compare & pull request]` button.
 3. Fill in the appropriate information for the name of the branch and a brief summary of the changes it contains.
    * The default configuration will be for the topic branch to be merged into the upstream's master branch.  You can change this if you want to submit to a different branch.
-   * If you are not done with your topic branch, but still want to share your progress with others. Start the name with ```WIP:``` (for work in progress). Example: ```WIP: adding bzip2 compression```
+   * If you are not done with your topic branch, start your PR name with ```WIP:``` (after work in progress). Example: ```WIP: adding bzip2 compression```
 4. Click `[Create pull request]`.
 
 You have now created a pull request (PR) that is pending several status checks before it can be merged.  Currently, the only check being performed is for source code formatting and style.  In the future, however, the will be a more in depth continuous integration system tied to the pull requests that tests for build and test failures every time a PR is submitted or updated.  Once the status checks pass, the PR will be eligible for merging by one of the project maintainers.

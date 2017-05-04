@@ -8,10 +8,14 @@ This wiki contains guidelines for the developer community contributing to ADIOS2
    - Write API
    - Read API
    - Engine I/O Applications
-       - File
+       - File I/O
        - Real-time wide area networks
-       - Interoperability
+       - HDF5 Interoperability
        - Staging
+   -Language Bindings
+       - C
+       - Fortran
+       - Python
 
 # Contributing to ADIOS2
 

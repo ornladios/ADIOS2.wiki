@@ -12,7 +12,7 @@ This wiki page contains coding guidelines that all developers must follow as sta
 <h3 class=""><code>Quality</code></h3>
     - Improve the quality of the final software product: reduce potential security risks (segmentation faults, memory leaks and overflows)
 
-- **Contents:**  
+**Contents:**  
     - [Clang Format Text Style](https://github.com/ornladios/ADIOS2/wiki/Clang-Format-Text-Style)  
     - [File Header Structure and Includes](https://github.com/ornladios/ADIOS2/wiki/File-Header-Structure-and-Includes)  
     - [Variables Scope, Functions, and Namespaces](https://github.com/ornladios/ADIOS2/wiki/Variables-Scope,-Functions,-and-Namespaces)  

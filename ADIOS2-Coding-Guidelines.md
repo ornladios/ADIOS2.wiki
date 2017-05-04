@@ -2,8 +2,8 @@ This wiki page contains coding guidelines that all developers must follow as sta
 
 # Objectives
 - ```Collaboration```
-    - Make your work easy to understand and share
-    - Allocate more time for path-finding, new functionality, and performance improvements rather than understanding developers' coding styles
+    - Make your work easy to understand and share among members of the ADIOS2 community
+    - Allocate more time for path-finding new functionality and performance improvements rather than understanding developers' coding styles
     - Expand developers and users base
 
 - ```Execution```

@@ -33,7 +33,7 @@ Setup your local repository for development:
    From https://github.com/chuckatkins/adios2
    Fetching upstream
    From https://github.com/ornladios/adios2
-   * [new branch]      master     -> upstream/master
+   * [new branch]      <strong>master     -> upstream/master</strong>
    * [new branch]      dashboard  -> upstream/dashboard
    * [new branch]      hooks      -> upstream/hooks
    Setting up git aliases...

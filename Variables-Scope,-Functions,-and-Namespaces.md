@@ -17,7 +17,7 @@
       int  rank = Foo( );
       ```
 
-3. <strong>Function Names:</strong> start with an upper case letter.
+3. <strong>Function naming:</strong> start with an upper case letter.
     * Don't
       ```cpp 
       void set_transform( const int myNumber );

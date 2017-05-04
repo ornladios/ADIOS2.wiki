@@ -103,4 +103,4 @@
        auto itMap = myMap.find("myName");
        ```
 
-8. <strong>Passing variables:</strong> Always pass by value primitives ( ```const int,  double ```), small  std::string (&lt;= 15 characters), and STL iterators if only a copy is needed. The latter doesn't apply when the original value needs to be changed beyond the scope of a function. For larger objects, pass by reference ( ADIOS <strong>&amp;</strong> adios,  std::vector &lt; std::string &gt;<strong>&amp;</strong> names ). These rules also apply to the ```auto``` keyword.
+8. <strong>Passing variables:</strong> Always pass by value primitives ( ```const int,  double ```), small  std::string (&lt;= 15 characters), and STL iterators if only a copy is needed. The latter doesn't apply when the original value needs to be changed beyond the scope of a function. For larger objects, pass by reference ( ```ADIOS &adios,  std::vector<std::string> &names``` ). These rules also apply to the ```auto``` keyword.

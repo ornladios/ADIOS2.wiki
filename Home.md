@@ -19,7 +19,7 @@ This wiki contains guidelines for the developer community contributing to ADIOS2
 
 # Contributing to ADIOS2
 
-**[Coding Guidelines](https://github.com/ornladios/ADIOS2/wiki/ADIOS2-Coding-Guidelines)**  
+- **[Coding Guidelines](https://github.com/ornladios/ADIOS2/wiki/ADIOS2-Coding-Guidelines)**  
     - [Clang Format Text Style](https://github.com/ornladios/ADIOS2/wiki/Clang-Format-Text-Style)  
     - [File Header Structure and Includes](https://github.com/ornladios/ADIOS2/wiki/File-Header-Structure-and-Includes)  
     - [Variables Scope, Functions, and Namespaces](https://github.com/ornladios/ADIOS2/wiki/Variables-Scope,-Functions,-and-Namespaces)  
@@ -29,4 +29,4 @@ This wiki contains guidelines for the developer community contributing to ADIOS2
     - [C Interoperability and Type Casting](https://github.com/ornladios/ADIOS2/wiki/C-Interoperability-and-Type-Casting)  
     - [Exceptions for Error Reporting](https://github.com/ornladios/ADIOS2/wiki/Exceptions-for-Error-Reporting)
 
-**[Contributing on GitHub](https://github.com/ornladios/ADIOS2/wiki/ADIOS2-Contributing-on-GitHub)**
+- **[Contributing on GitHub](https://github.com/ornladios/ADIOS2/wiki/ADIOS2-Contributing-on-GitHub)**

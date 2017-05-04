@@ -8,7 +8,7 @@ This wiki contains guidelines for the developer community contributing to ADIOS2
    - Write API
    - Read API
    - Engine I/O Applications
-       - File I/O
+       - BP Format File I/O
        - Real-time wide area networks
        - HDF5 Interoperability
        - Staging

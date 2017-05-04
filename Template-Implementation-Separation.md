@@ -4,13 +4,13 @@ ADIOS2 classes separate declarations from their implementation.  Typically this 
 3. To limit the scope of the acceptable template types via explicit template specialization in object files.  
 
 To maintain the distinct separation between template definition and implementation in ADIOS2, we use explicit instantiation with 4 different source file types:
-* ClassName.h
+* ```ClassName.h```
   * The main header file containing *only* the class and member declarations with no implementation.  This also contains the declarations for explicitly instantiated members.
-* ClassName.inl
+* ```ClassName.inl```
   * A file containing inline function implementations that need to be made public.  This is to be included at the bottom of ClassName.h and should *only* contain implementations that need to be made public.
-* ClassName.tcc
+* ```ClassName.tcc```
   * A file containing most of the template implementations that can be hidden through explicit instantiation.
-* ClassName.cpp
+* ```ClassName.cpp```
   * A file containing the non-template implementations and the explicit instation of any template members.
 
 ### Example

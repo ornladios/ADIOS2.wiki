@@ -3,29 +3,29 @@ At this point you are ready to get to work.  The first thing to do is to create 
 ### Create the topic branch
 
 1. Make sure you are starting from a current master:
-```
-$ git checkout master
-$ git pull
-```
+   ```
+   $ git checkout master
+   $ git pull
+   ```
 2. Create a branch for your change:
-```
-$ git checkout -b <your-topic-branch-name>
-```
+   ```
+   $ git checkout -b <your-topic-branch-name>
+   ```
 3. Make your changes and commits to the branch.
 4. Push the branch to your fork:
-```
-$ git push -u origin HEAD
-Counting objects: 189, done.
-Delta compression using up to 8 threads.
-Compressing objects: 100% (134/134), done.
-Writing objects: 100% (189/189), 70.30 KiB | 0 bytes/s, done.
-Total 189 (delta 128), reused 102 (delta 44)
-remote: Resolving deltas: 100% (128/128), completed with 82 local objects.
-To git@github.com:<your-GitHub-username-here>/adios2.git
- * [new branch]      HEAD -> <your-topic-branch-name>
-Branch <your-topic-branch-name> set up to track remote branch <your-topic-branch-name> from origin.
-$
-```
+   ```
+   $ git push -u origin HEAD
+   Counting objects: 189, done.
+   Delta compression using up to 8 threads.
+   Compressing objects: 100% (134/134), done.
+   Writing objects: 100% (189/189), 70.30 KiB | 0 bytes/s, done.
+   Total 189 (delta 128), reused 102 (delta 44)
+   remote: Resolving deltas: 100% (128/128), completed with 82 local objects.
+   To git@github.com:<your-GitHub-username-here>/adios2.git
+   * [new branch]      HEAD -> <your-topic-branch-name>
+   Branch <your-topic-branch-name> set up to track remote branch <your-topic-branch-name> from origin.
+   $
+   ```
 
 #### Do I need to merge master into my branch first?
 Not usually.  The only time to do that is to resolve conflicts.  You're pull request will be automatically rejected if merge-conflicts exist, in which case you can then resolve them by either re-basing your branch the current master (preferable):

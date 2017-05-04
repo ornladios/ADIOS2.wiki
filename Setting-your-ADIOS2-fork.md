@@ -1,9 +1,11 @@
 Setup your local repository for development:
 
-0. Get a GitHub account
+0. Get a GitHub account  
+
 1. <strong>Fork the main repository on GitHub</strong>:
      1. Navigate to https://github.com/ornladios/adios2 in your browser.
-     1. Click the `[Fork]` button in the upper right-hand side of the page.
+     1. Click the `[Fork]` button in the upper right-hand side of the page.  
+
 2. <strong>Clone the upstream repository to your local machine</strong>:
    ```bash
    $ mkdir adios
@@ -17,7 +19,8 @@ Setup your local repository for development:
    Resolving deltas: 100% (2738/2738), done.
    Checking connectivity... done.
    $
-   ```
+   ```  
+
 3. <strong>Run the ```scripts/development/setup.sh``` script</strong>.  The script will configure an ```upstream``` remote and link your local ```master``` branch to the upstream.
    ```bash
    $ cd source/

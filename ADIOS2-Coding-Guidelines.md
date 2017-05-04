@@ -2,9 +2,9 @@ This wiki page contains coding guidelines that all developers must follow as sta
 
 # Objectives
     - ```Collaboration```
-        - Make your work easy to understand and share
-        - Allocate more time for path-finding, new functionality, and performance improvements rather than understanding developers' coding styles
-        - Expand developers and users base
+        -- Make your work easy to understand and share
+        -- Allocate more time for path-finding, new functionality, and performance improvements rather than understanding developers' coding styles
+        -- Expand developers and users base
 
     - ```Execution```
         - Translate new research ideas into production by reusing features already in the C++11 standard or in the ADIOS2 infrastructure

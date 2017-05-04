@@ -30,4 +30,4 @@ This wiki contains guidelines for the developer community contributing to ADIOS2
     - [Exceptions for Error Reporting](https://github.com/ornladios/ADIOS2/wiki/Exceptions-for-Error-Reporting)
 
 - **[Contributing on GitHub](https://github.com/ornladios/ADIOS2/wiki/ADIOS2-Contributing-on-GitHub)**
-    - [Setting your ADIOS2 Fork](https://github.com/ornladios/ADIOS2/wiki/Setting-your-ADIOS2-fork)
+    - [Setting your local repository](https://github.com/ornladios/ADIOS2/wiki/Setting-your-local-repository)

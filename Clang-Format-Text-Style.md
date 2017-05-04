@@ -10,8 +10,8 @@
     <li>One Exception: when redefining long types with the **using** keyword some mnemonics and short names are allowed, always document scope.
 
 ```cpp  
-        // local 2D Vector of doubles  
-        using std::vector<std::vector<double>> = vDouble2D;
+// local 2D Vector of doubles  
+using std::vector<std::vector<double>> = vDouble2D;
 ```
    </li>
    </ul>

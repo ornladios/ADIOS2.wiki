@@ -1,15 +1,15 @@
 ADIOS 2.0 uses CMake for its build environment.  CMake expects projects to use "out-of-source" builds, which means keeping a separate build and source directory (different from autotools, which usually uses an in-source build).  To build ADIOS:
-1. <solid>Clone the repository</solid>:
+1. <strong>Clone the repository</strong>:
 ```
 $ mkdir adios
 $ cd adios
 $ git clone https://github.com/ornladios/adios2.git source
 ```
-2. Create a separate build directory:
+2. <strong>Create a separate build directory</strong>:
 ```
 $ mkdir build
 ```
-3. Configure the project with CMake.  The following options can be specified as `ON` or `OFF` with cmake's `-DVAR=VALUE` syntax:
+3. <strong>Configure the project with CMake</strong>.  The following options can be specified as `ON` or `OFF` with cmake's `-DVAR=VALUE` syntax:
   * `ADIOS_BUILD_SHARED_LIBS` - Build shared libraries (`OFF` for static)
   * `ADIOS_BUILD_EXAMPLES   ` - Build examples
   * `ADIOS_BUILD_TESTING    ` - Build test code
@@ -17,9 +17,9 @@ $ mkdir build
   * `ADIOS_USE_BZip2        ` - Enable BZip2 compression
   * `ADIOS_USE_ADIOS1       ` - Enable the ADIOS 1.x engine
   * `ADIOS_USE_DataMan      ` - Enable the DataMan engine
-```
+```bash
 $ cd build
-$ cmake -DADIOS_USE_MPI=OFF ../source
+$ cmake -DADIOS_USE_MPI=ON -DADIOS_USE_BZip2=ON ../source
 -- The C compiler identification is GNU 6.3.1
 -- The CXX compiler identification is GNU 6.3.1
 -- Check for working C compiler: /usr/bin/cc
@@ -47,7 +47,7 @@ ADIOS2 build configuration:
     Library Type: shared
     Build Type:   Debug
     Testing: ON
-    MPI:     OFF
+    MPI:     ON
     BZip2:   ON
     ADIOS1:  OFF
     DataMan: OFF
@@ -59,11 +59,11 @@ $
 ```
 You can also use CMake's curses-base UI with `ccmake ../source`.
 
-3. Compile:
+4. <strong>Compile</strong>:
 ```
 $ make -j8
 ```
-4. Run tests:
+5. <strong>Run tests</strong>:
 ```
 $ make test
 ```

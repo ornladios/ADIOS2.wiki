@@ -1,5 +1,5 @@
 From ```ADIOS2/examples/hello/bpWriter/helloBPWriter.cpp```. Self-documented Write example.
-After compiling with CMake in the chose build directory execute:
+After compiling with CMake in the chosen build directory execute:
 ```
 $ cd ./bin 
 $ mpirun -n 8 helloBPWriter.exe

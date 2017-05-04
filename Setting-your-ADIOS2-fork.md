@@ -1,7 +1,7 @@
 Setup your local repository for development:
 Pre-requisites:  
-    1. GitHub account
-    1. Local git installation
+1. GitHub account
+1. Local git installation
 
 1. <strong>Fork the main repository on GitHub</strong>:
     1. Navigate to https://github.com/ornladios/adios2 in your browser.

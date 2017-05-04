@@ -1,4 +1,4 @@
-At this point you are ready to get to work.  The first thing to do is to create a branch.  ADIOS uses a "branchy" workflow where all changes are committed through self-contained "topic branches".  This helps ensure a clean traceable git history and reduce conflicts.
+At this point you are ready to get to work.  The first thing to do is to create a branch.  ADIOS2 uses a "branchy" workflow where all changes are committed through self-contained "topic branches".  This helps ensure a clean traceable git history and reduce conflicts.
 
 ### Create the topic branch
 

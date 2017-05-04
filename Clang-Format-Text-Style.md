@@ -19,7 +19,7 @@ using std::vector<std::vector<double>> = vDouble2D;
 
 <strong>Using and typedef keywords:</strong> Prefer the keyword  using  over  typedef  for readability. Only rename very long complex or custom types, do not rename standard types ( int ,  double ,  std::vector ). Prefer including ADIOSTypes.h as it contains fixed types in the std:: namespace  uint8_t, uint64_t . 
 <ul>
-<li>Don't:
+<li>
 ```cpp   
 typedef std::vector<std::vector<std::map<std::string, double>>> MapIn2DVector; 
 ```

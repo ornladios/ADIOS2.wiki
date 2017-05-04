@@ -17,7 +17,7 @@ $ mkdir build
   * `ADIOS_USE_BZip2        ` - Enable BZip2 compression
   * `ADIOS_USE_ADIOS1       ` - Enable the ADIOS 1.x engine
   * `ADIOS_USE_DataMan      ` - Enable the DataMan engine
-```bash
+```cmake
 $ cd build
 $ cmake -DADIOS_USE_MPI=ON -DADIOS_USE_BZip2=ON ../source
 -- The C compiler identification is GNU 6.3.1

@@ -41,7 +41,8 @@
       ```
 
 5. <strong>Constant function arguments</strong>: use ``const`` if the state of the argument is not changed inside that function. This is independent if the passed variable is non-const.
-Example:
+
+* Example for WriteFoo declaration:
       ```cpp
       double foo = GetFoo( );
       WriteFoo( foo );

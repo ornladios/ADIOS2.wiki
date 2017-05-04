@@ -10,7 +10,8 @@ This wiki page contains coding guidelines that all developers must follow as sta
     - Execute new ideas faster by using features already in the language standard
 
 <h3 class=""><code>Quality</code></h3>
-    - Improve the quality of the final software product: reduce potential security risks (segmentation faults, memory leaks and overflows)
+    - Improve the quality of the final software product: reduce potential security risks (segmentation faults, memory leaks and overflows)  
+
 
 **Contents:**  
     - [Clang Format Text Style](https://github.com/ornladios/ADIOS2/wiki/Clang-Format-Text-Style)  

@@ -1,6 +1,6 @@
 1. <strong>License header:</strong> All files start with the ADIOS2 Apache license header, file name, creation date, and author's name. Contact information is encouraged. 
-    ```cpp
     <strong>
+    ```cpp
     /*
      * Distributed under the OSI-approved Apache License, Version 2.0.  See
      * accompanying file Copyright.txt for details.
@@ -10,8 +10,8 @@
      *  Created on: April 27, 2017
      *      Author: Mark Alexander Godoy  godoyma@email.com
      */
-    </strong> 
     ```
+    </strong> 
 
 2. <strong>Header files include guards:</strong> all header files must have include guards to prevent name conflict. These are place right after the license and at the end of the file. The adopted format includes the relative path in ADIOS. For example, file _adios2/engine/bp/BPFileWriter.h_  will contain the following include guards:   
     ```cpp

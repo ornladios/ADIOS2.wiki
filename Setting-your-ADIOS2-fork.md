@@ -1,10 +1,11 @@
 Setup your local repository for development:
-
-0. Get a GitHub account if you don't have one
+Pre-requisites:
+    1. GitHub account
+    1. Local git installation
 
 1. <strong>Fork the main repository on GitHub</strong>:
-     1. Navigate to https://github.com/ornladios/adios2 in your browser.
-     1. Click the `[Fork]` button in the upper right-hand side of the page.  
+    1. Navigate to https://github.com/ornladios/adios2 in your browser.
+    1. Click the `[Fork]` button in the upper right-hand side of the page.  
 
 2. <strong>Clone the upstream repository to your local machine</strong>:
    ```bash

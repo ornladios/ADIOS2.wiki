@@ -31,7 +31,7 @@
     * _Don't_
       ```cpp 
          int foo = ( int ) bar;
-         char* buffer = (char*) data;
+         char* buffer = ( char* ) data;
       ```
     * _Do_
       ```cpp 

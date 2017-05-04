@@ -1,4 +1,3 @@
-Setup your local repository for development:  
 - Prerequisites:  
     1. GitHub account
     1. Local git installation

@@ -40,7 +40,7 @@
           void SetName( const std::string name );
       }
       ```
-    * _Don't_
+    * _Do_
       ```cpp
       struct Attribute
       { 

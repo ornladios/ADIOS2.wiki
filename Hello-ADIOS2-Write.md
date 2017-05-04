@@ -44,6 +44,7 @@ int main(int argc, char *argv[])
 
     //run ADIOS in debug mode (recommended)
     const bool adiosDebug = true;
+    //Create the adios Factory object passing MPI, info, and debug options
     adios::ADIOS adios(MPI_COMM_WORLD, adios::Verbose::INFO, adiosDebug);
 
     // Application variables

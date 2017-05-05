@@ -5,7 +5,7 @@
     std::complex<double> partialSum(0.0, 0.0);
     ```
     and
-    ```
+    ```cpp
     void Foo( int first, double& secondArg );
     ```
 

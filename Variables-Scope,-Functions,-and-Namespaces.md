@@ -33,7 +33,7 @@
       std::string GetStreamName( const Stream &stream );
       ```
 
-1. **Lambda functions naming:** use hungarian notation with the prefix **lf_** 
+1. **Lambda functions naming:** use hungarian notation with the prefix ``lf_``
     * _Don't_
       ```cpp 
       auto SetValue = [ ]( const double value )

@@ -1,11 +1,11 @@
-1. <strong>Local scope variables and arguments in function declaration:</strong> first letter must be lower case.  
+1. **Local scope variables and arguments in function declaration:** first letter must be lower case.  
     ```cpp
     int rank = 0;
     double length = 10.5;
     void Foo( int arg1, double& arg2 );
     ```
 
-2. <strong>Variable declaration:</strong> declare variables right when they are needed, not at the beginning (_e.g._ avoid Fortran style) of a section of code. 
+1. **Variable declaration:** declare variables right when they are needed, not at the beginning (_e.g._ avoid Fortran style) of a section of code. 
     * _Don't_
       ```cpp 
       int  rank;
@@ -17,7 +17,7 @@
       int  rank = Foo( );
       ```
 
-3. <strong>Function naming:</strong> start with an upper case letter.
+1. **Function naming:** Use _Pascal Case_, also known as _Upper Camel Case_, for function names (stand alone or member).
     * _Don't_
       ```cpp 
       void set_transform( const int myNumber );
@@ -29,7 +29,7 @@
       std::string GetStreamName( const Stream &stream );
       ```
 
-4. <strong>Lambda functions naming:</strong> use hungarian notation with the prefix <strong>lf_</strong> 
+1. **Lambda functions naming:** use hungarian notation with the prefix **lf_** 
     * _Don't_
       ```cpp 
       auto SetValue = [ ]( const double value )
@@ -45,7 +45,7 @@
       };
       ```
 
-5. <strong>adios namespace:</strong> all code must be enclosed in the namespace adios.
+1. **adios namespace:** all code must be enclosed in the namespace adios.
     * _Don't_
       ```cpp 
       class  Derived :  public  Base 
@@ -67,8 +67,8 @@
 
       ```
 
-6. <strong>Avoid the using namespace clause:</strong> use the namespace:: explicitly. This prevents name conflict and allows identifying the function/variable source.
-    * Exception: fixed size integers in ADIOSTypes.h (_e.g._  ```uint64_t, uint8_t```), no need for the namespace std::
+1. **Avoid the using namespace clause:** use the namespace:: explicitly. This prevents name conflict and allows identifying the function/variable source.
+    * Exception: fixed size integers in ADIOSTypes.h (_e.g._  ``uint64_t, uint8_t``), no need for the namespace std::
     * _Don't_
       ```cpp    
       #include <iostream>
@@ -84,7 +84,7 @@
       std::cout << "My message here\n";
 
  
-7. <strong>auto</strong>  <strong>keyword</strong>: it must not interfere with understanding the logic of the code (don't abuse its use). 
+1. **auto**  **keyword**: it must not interfere with understanding the logic of the code (don't abuse its use). 
     * _Don't_ replace primitive or STL types
       ```cpp
       // not obvious, could be short, int, unsigned int  
@@ -94,7 +94,7 @@
       // not obvious, type of m_Weights not known  
       auto &amp; weights = myClass.m_Weights;  
 
-    * _Do_ use primitive or STL types for clarity, rules for ```const``` and references ```&``` apply. Use  ```auto``` for iterators.
+    * _Do_ use primitive or STL types for clarity, rules for ``const`` and references ``&`` apply. Use  ``auto`` for iterators.
        ```cpp
        const unsigned int rank = 1;  
        double height = 2.5;  
@@ -103,4 +103,4 @@
        auto itMap = myMap.find("myName");
        ```
 
-8. <strong>Passing variables:</strong> Always pass by value primitives ( ```const int,  double ```), small  std::string objects (&lt;= 15 characters), and STL iterators if only a copy is needed. The latter doesn't apply when the original value needs to be changed beyond the scope of a function. For larger objects, pass by reference ( ```ADIOS &adios,  std::vector<std::string> &names``` ). These rules also apply to the ```auto``` keyword.
+1. **Passing variables:** Always pass by value primitives ( ``const int,  double ``), small  std::string objects (&lt;= 15 characters), and STL iterators if only a copy is needed. The latter doesn't apply when the original value needs to be changed beyond the scope of a function. For larger objects, pass by reference ( ``ADIOS &adios,  std::vector<std::string> &names`` ). These rules also apply to the ``auto`` keyword.

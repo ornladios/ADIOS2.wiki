@@ -1,8 +1,12 @@
-1. **Local scope variables and arguments in function declaration:** first letter must be lower case.  
+1. **Local scope variables and arguments in function declaration:** Use _camelCase_ for local variables and function arguments.
     ```cpp
     int rank = 0;
     double length = 10.5;
-    void Foo( int arg1, double& arg2 );
+    std::complex<double> partialSum(0.0, 0.0);
+    ```
+    and
+    ```
+    void Foo( int first, double& secondArg );
     ```
 
 1. **Variable declaration:** declare variables right when they are needed, not at the beginning (_e.g._ avoid Fortran style) of a section of code. 
@@ -17,7 +21,7 @@
       int  rank = Foo( );
       ```
 
-1. **Function naming:** Use _Pascal Case_, also known as _Upper Camel Case_, for function names (stand alone or member).
+1. **Function naming:** Use _PascalCase_, also known as _UpperCamelCase_, for function names (stand alone or member).
     * _Don't_
       ```cpp 
       void set_transform( const int myNumber );

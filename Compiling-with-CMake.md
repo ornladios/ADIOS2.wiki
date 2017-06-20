@@ -9,7 +9,7 @@ $ git clone https://github.com/ornladios/adios2.git source
 ```
 $ mkdir build
 ```
-3. <strong>Configure the project with CMake</strong>.  The following options can be specified as `ON` or `OFF` with cmake's `-DVAR=VALUE` syntax:
+3. <strong>Configure the project with CMake</strong>.  The following options can be specified as `ON` or `OFF` with cmake's `-DVAR=VALUE` syntax, where VAR options are:
   * `ADIOS_BUILD_SHARED_LIBS` - Build shared libraries (`OFF` for static)
   * `ADIOS_BUILD_EXAMPLES   ` - Build examples
   * `ADIOS_BUILD_TESTING    ` - Build test code
@@ -18,9 +18,16 @@ $ mkdir build
   * `ADIOS_USE_ZFP          ` - Enable [ZFP](https://github.com/LLNL/zfp) compression
   * `ADIOS_USE_ADIOS1       ` - Enable the [ADIOS 1.x](https://www.olcf.ornl.gov/center-projects/adios/) engine
   * `ADIOS_USE_DataMan      ` - Enable the DataMan engine for WAN transports
-```cmake
+  * `ADIOS_USE_Python       ` - Enable the Python bindings
+
+In addition, the -DCMAKE_VAR:
+  * `CMAKE_INSTALL_PREFIX   ` - Prefix location for installation with `make install`
+  * `CMAKE_BUILD_TYPE       ` - Debug (default, debugging symbols), or Release (compiler optimizations)
+
+```
+cmake
 $ cd build
-$ cmake -DADIOS_USE_MPI=ON -DADIOS_USE_BZip2=ON ../source
+$ cmake -DADIOS_USE_MPI=ON -DADIOS_USE_BZip2=ON -DCMAKE_BUILD_TYPE=Debug ../source
 -- The C compiler identification is GNU 6.3.1
 -- The CXX compiler identification is GNU 6.3.1
 -- Check for working C compiler: /usr/bin/cc

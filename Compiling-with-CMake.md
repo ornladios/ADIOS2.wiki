@@ -24,6 +24,7 @@ In addition, the -DCMAKE_VAR frequent options can be selected:
   * `CMAKE_INSTALL_PREFIX   ` - Prefix location for installation with `make install`, default depends on system (e.g. /usr/local)
   * `CMAKE_BUILD_TYPE       ` - Debug (default, debugging symbols), or Release (compiler optimizations)
 
+Example:
 ```
 cmake
 $ cd build

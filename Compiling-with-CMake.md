@@ -20,8 +20,8 @@ $ mkdir build
   * `ADIOS_USE_DataMan      ` - Enable the DataMan engine for WAN transports
   * `ADIOS_USE_Python       ` - Enable the Python bindings
 
-In addition, the -DCMAKE_VAR:
-  * `CMAKE_INSTALL_PREFIX   ` - Prefix location for installation with `make install`
+In addition, the -DCMAKE_VAR frequent options can be selected:
+  * `CMAKE_INSTALL_PREFIX   ` - Prefix location for installation with `make install`, default depends on system (e.g. /usr/local)
   * `CMAKE_BUILD_TYPE       ` - Debug (default, debugging symbols), or Release (compiler optimizations)
 
 ```

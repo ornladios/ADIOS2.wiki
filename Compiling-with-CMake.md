@@ -20,7 +20,7 @@ $ mkdir build
   * `ADIOS_USE_DataMan      ` - Enable the DataMan engine for WAN transports
   * `ADIOS_USE_Python       ` - Enable the Python bindings
 
-Important: CMake has an AUTO discovery "ON" default option. If a certain dependency is found in the system installation path (_e.g._ /usr/), not a custom one (_e.g._ /home , /opt ) it will turn on installation for that dependency automatically. 
+<strong>Important, automatic discovery</strong>: CMake has an AUTO discovery "ON" default option. If a certain dependency is found in the system installation path (_e.g._ /usr/), not a custom one (_e.g._ /home , /opt ) it will turn on installation for that dependency automatically. 
 
 In addition, the -DCMAKE_VAR frequent options can be selected:
   * `CMAKE_INSTALL_PREFIX   ` - Prefix location for installation with `make install`, default depends on system (_e.g._ /usr/local)

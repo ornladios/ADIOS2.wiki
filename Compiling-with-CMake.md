@@ -1,4 +1,4 @@
-ADIOS 2.0 uses CMake for its build environment.  CMake expects projects to use "out-of-source" builds, which means keeping a separate build and source directory (different from autotools, which usually uses an in-source build).  To build ADIOS:
+ADIOS 2.0 uses CMake for its build environment.  CMake expects projects to use "out-of-source" builds, which means keeping a separate build and source directory (different from autotools, which usually uses an in-source build).  To build ADIOS 2.0:
 1. <strong>Clone the repository</strong>:
 ```
 $ mkdir adios
@@ -9,7 +9,7 @@ $ git clone https://github.com/ornladios/adios2.git source
 ```
 $ mkdir build
 ```
-3. <strong>Configure the project with CMake</strong>.  The following options can be specified as `ON` or `OFF` with cmake's `-DVAR=VALUE` syntax, where VAR options are:
+3. <strong>Configure the project with CMake</strong>. The following options can be specified as `ON` or `OFF` with cmake's `-DVAR=VALUE` syntax, where VAR options are:
   * `ADIOS_BUILD_SHARED_LIBS` - Build shared libraries (`OFF` for static)
   * `ADIOS_BUILD_EXAMPLES   ` - Build examples
   * `ADIOS_BUILD_TESTING    ` - Build test code
@@ -20,15 +20,16 @@ $ mkdir build
   * `ADIOS_USE_DataMan      ` - Enable the DataMan engine for WAN transports
   * `ADIOS_USE_Python       ` - Enable the Python bindings
 
+Important: CMake has an AUTO discovery "ON" default option. If a certain dependency is found in the system installation path (_e.g._ /usr/), not a custom one (_e.g._ /home , /opt ) it will turn on installation for that dependency automatically. 
+
 In addition, the -DCMAKE_VAR frequent options can be selected:
-  * `CMAKE_INSTALL_PREFIX   ` - Prefix location for installation with `make install`, default depends on system (e.g. /usr/local)
+  * `CMAKE_INSTALL_PREFIX   ` - Prefix location for installation with `make install`, default depends on system (_e.g._ /usr/local)
   * `CMAKE_BUILD_TYPE       ` - Debug (default, debugging symbols), or Release (compiler optimizations)
 
 Example:
 ```
-cmake
 $ cd build
-$ cmake -DADIOS_USE_MPI=ON -DADIOS_USE_BZip2=ON -DCMAKE_BUILD_TYPE=Debug ../source
+$ cmake -DADIOS_USE_MPI=ON -DADIOS_USE_BZip2=ON -DCMAKE_BUILD_TYPE=Debug ../ADIOS2
 -- The C compiler identification is GNU 6.3.1
 -- The CXX compiler identification is GNU 6.3.1
 -- Check for working C compiler: /usr/bin/cc

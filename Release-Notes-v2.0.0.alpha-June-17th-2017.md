@@ -30,6 +30,7 @@ This is list of partial features support in ADIOS 2.0.0.alpha that are included 
 | Global Variable     |   &#9989; (Global)  | &#9989; (Variable)   |
 | Joined Dimensions |   &#65794;  | &#9989; |
 | Dimension Variable | &#9989; | deprecated |
+| Constant Dimension Variable | &#65794;  | &#9989; |
 | Selection |   &#9989;  | Partial   |
 | Memory Selection |   &#9989;  | &#65794; |
 | Attributes    |   &#9989;  | &#65794;  |
@@ -37,9 +38,11 @@ This is list of partial features support in ADIOS 2.0.0.alpha that are included 
 | Config XML    |   &#9989;  | &#9989;   |
 | Threaded Operations   |  &#65794;  | &#9989;  |
 | Collective Metadata | &#9989;  | &#65794; (see Utils bpmeta)  |
+| BP1 Format    |   &#9989;  | &#9989; (bitmap stats not supported)    |     
+| BP2 Format    |   ---  | (experimental)   |     
 | **I/O Modes** | &#9989; (Transports)  | Partial  |
-| BP File N-to-N   |   &#9989; (POSIX)  | &#9989;   |  
-| BP File N-to-M   |   &#9989; (MPI_Aggregate)  | &#65794;  |  
+| BP1 File N-to-N   |   &#9989; (POSIX)  | &#9989;   |  
+| BP1 File N-to-M   |   &#9989; (MPI_Aggregate)  | &#65794;  |
 | HDF5   |   &#9989;  | &#9989;  |
 | WAN (DataMan)         |  &#65794;  | &#9989;  |
 | **Read API** | &#9989;  | Partial wrapper around ADIOS1  |

@@ -19,9 +19,9 @@ Initial version of the ADaptable Input Output System, ADIOS2. This alpha version
 |               | [gtest](https://github.com/google/googletest/blob/master/googletest/docs/Primer.md) |
 |               | [kwsys](https://github.com/commontk/KWSys) |
 
-#Feature Support
+# Feature Support
 
-This is list of partial features support in ADIOS 2.0.0.alpha that are included in [ADIOS 1.12](https://www.olcf.ornl.gov/center-projects/adios/). The goal of this list is to provide a simple overview to those familiar with ADIOS and a roadmap of the features to be covered in the next beta release in December 2017.
+This is list of partial features support in ADIOS 2.0.0.alpha that are included in [ADIOS 1.12](https://www.olcf.ornl.gov/center-projects/adios/). The goal of this list is to provide a simple overview to those familiar with ADIOS. It also provides a roadmap of the features from ADIOS 1.12 to be implemented in the next beta release in December 2017.
 
 | **Feature**   | ADIOS 1.12 | ADIOS 2.0.0.alpha |
 | ------------- |:-------------:|:-------------:| 

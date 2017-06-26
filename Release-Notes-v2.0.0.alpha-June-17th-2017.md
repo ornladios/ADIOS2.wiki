@@ -1,9 +1,12 @@
 Initial version of the ADaptable Input Output System, ADIOS2. This alpha version is intended to be distributed so users and developers can test the preliminary supported features, provide feedback on the source code, documentation and development flows, and report bugs. This version is not intended for production quality purposes.     
 
-| **Summary**   |                            |
-| ------------- |----------------------------|
-| License       | [Apache License v2.0](https://www.apache.org/licenses/LICENSE-2.0)| 
+|**Summary**    |                            |
+|:------------- |----------------------------|
+| Product Name  | ADIOS2                     | 
+| Version       | 2.0.0.alpha                |
+| Release Date  | June 30th 2017             |
 | Language      | C++11                      |
+| License       | [Apache License v2.0](https://www.apache.org/licenses/LICENSE-2.0)| 
 | Build System  | CMake v3.8.1 (recommended) |
 | Supported 64-bit OS  | Linux |
 |               | Mac OS X El Capitan   |
@@ -16,7 +19,9 @@ Initial version of the ADaptable Input Output System, ADIOS2. This alpha version
 |               | [gtest](https://github.com/google/googletest/blob/master/googletest/docs/Primer.md) |
 |               | [kwsys](https://github.com/commontk/KWSys) |
 
+#Feature Support
 
+This is list of partial features support in ADIOS 2.0.0.alpha that are included in [ADIOS 1.12](https://www.olcf.ornl.gov/center-projects/adios/). The goal of this list is to provide a simple overview to those familiar with ADIOS and a roadmap of the features to be covered in the next beta release in December 2017.
 
 | **Feature**   | ADIOS 1.12 | ADIOS 2.0.0.alpha |
 | ------------- |:-------------:|:-------------:| 
@@ -43,4 +48,5 @@ Initial version of the ADaptable Input Output System, ADIOS2. This alpha version
 | Python   | &#9989; Cython | &#9989; PyBind11 |
 | C   | &#9989; |  &#65794; |
 | Fortran   | &#9989; |  &#65794; |
-
+| **Automatic testing**   |
+| gtest   | &#65794; |  &#9989; |

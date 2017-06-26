@@ -11,7 +11,7 @@ This wiki provides a quick introduction to ADIOS2. The examples and development 
    - Generating Doxygen API Documentation
 
 # Release Documents:
-   ## v2.0.0.alpha June 30th, 2017
+   - v2.0.0.alpha June 30th, 2017
       - [Release Notes]()
       - [User Guide]()
 

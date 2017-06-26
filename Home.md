@@ -1,5 +1,5 @@
 Welcome to the ADIOS2 wiki!  
-This wiki provides a quick introduction to ADIOS2. The examples and development workflows presented here should complement the Design Specs and doxygen API documentation, and the User and Developer Guides.
+This wiki provides a quick introduction to ADIOS2, Release Notes and User Guide, as well as Developers' Guidelines for contributing on GitHub. A more detailed Developers' Guide is under progress.
 
 **Contents:**
 
@@ -14,7 +14,6 @@ This wiki provides a quick introduction to ADIOS2. The examples and development 
    - v2.0.0.alpha June 30th, 2017
       - [Release Notes](https://github.com/ornladios/ADIOS2/wiki/Release-Notes-v2.0.0.alpha-June-17th-2017)
       - [User Guide]()
-
 
 # Contributing to ADIOS2
 

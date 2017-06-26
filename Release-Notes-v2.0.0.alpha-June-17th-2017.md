@@ -25,15 +25,19 @@ This is list of partial features support in ADIOS 2.0.0.alpha that are included 
 
 | **Feature**   | ADIOS 1.12 | ADIOS 2.0.0.alpha |
 | ------------- |:-------------:|:-------------:| 
-| Local Variables   |   &#9989;  | &#9989;   |
-| Global Variables  |   &#9989;  | &#9989;   |
-| Variable Selection |   &#9989;  | Partial   |
+| **Write API** |               |               |
+| Local Variable   |   &#9989; (Offsets, LocalDimensions)  | &#9989; (Start, Count)   |
+| Global Variable     |   &#9989; (Global)  | &#9989; (Variable)   |
+| Joined Dimensions |   &#65794;  | &#9989; |
+| Dimension Variable | &#9989; | deprecated |
+| Selection |   &#9989;  | Partial   |
+| Memory Selection |   &#9989;  | &#65794; |
 | Attributes    |   &#9989;  | &#65794;  |
 | Transforms    |   &#9989;  | &#65794;  |
 | Config XML    |   &#9989;  | &#9989;   |
 | Threaded Operations   |  &#65794;  | &#9989;  |
 | Collective Metadata | &#9989;  | &#65794; (see Utils bpmeta)  |
-| **Write API Transports** | &#9989;  | Partial  |
+| **I/O Modes** | &#9989; (Transports)  | Partial  |
 | BP File N-to-N   |   &#9989; (POSIX)  | &#9989;   |  
 | BP File N-to-M   |   &#9989; (MPI_Aggregate)  | &#65794;  |  
 | HDF5   |   &#9989;  | &#9989;  |

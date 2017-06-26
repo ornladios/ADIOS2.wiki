@@ -10,6 +10,12 @@ This wiki provides a quick introduction to ADIOS2. The examples and development 
    - Language Bindings: C, Fortran, Python
    - Generating Doxygen API Documentation
 
+# Release Documents:
+   ## v2.0.0.alpha June 30th, 2017
+      - [Release Notes]()
+      - [User Guide]()
+
+
 # Contributing to ADIOS2
 
 - **[Coding Guidelines](https://github.com/ornladios/ADIOS2/wiki/ADIOS2-Coding-Guidelines)**  

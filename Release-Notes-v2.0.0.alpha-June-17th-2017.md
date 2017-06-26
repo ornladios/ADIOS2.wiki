@@ -22,7 +22,7 @@ Initial version of the ADaptable Input Output System, ADIOS2. This alpha version
 | ------------- |:-------------:|:-------------:| 
 | Local Variables   |   &#9989;  | &#9989;   |
 | Global Variables  |   &#9989;  | &#9989;   |
-| Variable Selection     |   &#9989;  | &#9989; (partial)   |
+| Variable Selection |   &#9989;  | Partial   |
 | Attributes    |   &#9989;  | &#65794;  |
 | Transforms    |   &#9989;  | &#65794;  |
 | Config XML    |   &#9989;  | &#9989;   |
@@ -38,5 +38,9 @@ Initial version of the ADaptable Input Output System, ADIOS2. This alpha version
 | bpmeta   | &#9989;  | &#65794;  |
 | bpls     | &#9989;  | &#65794;  |
 | bpdump   | &#9989;  | &#65794;  |
-
+| **Language Support**   |
+| C++   | &#9989; through C  | &#9989; Native |
+| Python   | &#9989; Cython | &#9989; PyBind11 |
+| C   | &#9989; |  &#65794; |
+| Fortran   | &#9989; |  &#65794; |
 

@@ -23,9 +23,11 @@ Initial version of the ADaptable Input Output System, ADIOS2. This alpha version
 | **Write API**     | 
 | File N-to-N   |   &#9989; (POSIX)  | &#9989;   |  
 | File N-to-M   |   &#9989; (MPI_Aggregate)  | &#65794;  |  
+| Collective Metadata | &#9989;  | &#65794; (bpmeta postmortem)  |
 | Variables     |   &#9989;  | &#9989;   |
 | Transforms    |   &#9989;  | &#65794;  |
 | Attributes    |   &#9989;  | &#65794;  |
+|               |            |           |
 
 
 

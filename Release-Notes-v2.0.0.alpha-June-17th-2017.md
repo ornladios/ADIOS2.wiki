@@ -1,8 +1,8 @@
 Initial version of ADIOS2. This alpha version is intended to be distributed so users and developers can test 
 
-| Summary       |                            |
+|Summary       |                            |
 | ------------- |----------------------------|
-| License       |                            | 
+| License       | [Apache License v2.0](https://www.apache.org/licenses/LICENSE-2.0)| 
 | Language      | C++11                      |
 | Supported OS  | Linux, Windows 10, Mac OS  |
 | Architecture  | 64-bit                     |

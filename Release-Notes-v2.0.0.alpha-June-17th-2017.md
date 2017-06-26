@@ -20,16 +20,18 @@ Initial version of the ADaptable Input Output System, ADIOS2. This alpha version
 
 | **Feature**   | ADIOS 1.12 | ADIOS 2.0.0.alpha |
 | ------------- |:-------------:|:-------------:| 
-| **Write API**     | 
 | Collective Metadata | &#9989;  | &#65794; (see Utils)  |
 | Variables     |   &#9989;  | &#9989;   |
 | Attributes    |   &#9989;  | &#65794;  |
 | Transforms    |   &#9989;  | &#65794;  |
 | Config XML    |   &#9989;  | &#9989;   |
+| Threaded Operations   |  &#65794;  | &#9989;  |
+| **Write API Transports** | &#9989;  | Partial  |
 | BP File N-to-N   |   &#9989; (POSIX)  | &#9989;   |  
 | BP File N-to-M   |   &#9989; (MPI_Aggregate)  | &#65794;  |  
 | HDF5 Interoperability |   &#9989;  | &#9989;  |
-| Threaded Operations   |  &#65794;  | &#9989;  |
+| WAN (DataMan)         |  &#65794;  | &#9989;  |
+| **Read API** | &#9989;  | Not implemented yet  |
 | **Utils**   |            | all compatible with ADIOS1.12 |
 | bpmeta   | &#9989;  | &#65794;  |
 | bpls     | &#9989;  | &#65794;  |

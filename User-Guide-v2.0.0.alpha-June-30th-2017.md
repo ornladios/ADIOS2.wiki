@@ -6,7 +6,7 @@
     1.2 Adaptable I/O beyond files: WAN, RDMA, Staging  
     1.3 Hello Write Example
     
-2. ADIOS2 Core Classes
+2. ADIOS2 Core Classes  
     2.1 ADIOS  
     2.2 IO  
     2.3 Variable  

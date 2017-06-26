@@ -21,7 +21,8 @@ Initial version of the ADaptable Input Output System, ADIOS2. This alpha version
 | Feature       | ADIOS 1.12 | ADIOS 2.0.0.alpha | ADIOS 2.0.0.beta |
 | ------------- |------------|-------------------| -----------------|
 | Write API     | 
-| ------------- |------------|-------------------| -----------------|
+| File N-to-N   |   &#10004;  | &#10004;  |   |
+| File N-to-M   |   &#10004;  | &#65794;  |   |
 
 
 

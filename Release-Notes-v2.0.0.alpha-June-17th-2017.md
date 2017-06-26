@@ -15,3 +15,16 @@ Initial version of the ADaptable Input Output System, ADIOS2. This alpha version
 |               | [pugixml](http://pugixml.org/) | 
 |               | [gtest](https://github.com/google/googletest/blob/master/googletest/docs/Primer.md) |
 |               | [kwsys](https://github.com/commontk/KWSys) |
+|---------------|--------------------------------------------|
+
+
+| Feature       | ADIOS 1.12 | ADIOS 2.0.0.alpha | ADIOS 2.0.0.beta |
+| ------------- |------------|-------------------| -----------------|
+| Write API     | 
+| ------------- |------------|-------------------| -----------------|
+
+
+
+
+
+

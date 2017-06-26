@@ -20,25 +20,23 @@ Initial version of the ADaptable Input Output System, ADIOS2. This alpha version
 
 | **Feature**   | ADIOS 1.12 | ADIOS 2.0.0.alpha |
 | ------------- |:-------------:|:-------------:| 
-| Collective Metadata | &#9989;  | &#65794; (see Utils)  |
-| Variables     |   &#9989;  | &#9989;   |
+| Local Variables   |   &#9989;  | &#9989;   |
+| Global Variables  |   &#9989;  | &#9989;   |
+| Variable Selection     |   &#9989;  | &#9989; (partial)   |
 | Attributes    |   &#9989;  | &#65794;  |
 | Transforms    |   &#9989;  | &#65794;  |
 | Config XML    |   &#9989;  | &#9989;   |
 | Threaded Operations   |  &#65794;  | &#9989;  |
+| Collective Metadata | &#9989;  | &#65794; (see Utils bpmeta)  |
 | **Write API Transports** | &#9989;  | Partial  |
 | BP File N-to-N   |   &#9989; (POSIX)  | &#9989;   |  
 | BP File N-to-M   |   &#9989; (MPI_Aggregate)  | &#65794;  |  
-| HDF5 Interoperability |   &#9989;  | &#9989;  |
+| HDF5   |   &#9989;  | &#9989;  |
 | WAN (DataMan)         |  &#65794;  | &#9989;  |
-| **Read API** | &#9989;  | Not implemented yet  |
-| **Utils**   |            | all compatible with ADIOS1.12 |
+| **Read API** | &#9989;  | Partial wrapper around ADIOS1  |
+| **Utils**   |            | All compatible with ADIOS1.12 |
 | bpmeta   | &#9989;  | &#65794;  |
 | bpls     | &#9989;  | &#65794;  |
 | bpdump   | &#9989;  | &#65794;  |
-
-
-
-
 
 

@@ -1,4 +1,4 @@
-Initial version of the ADaptable Input Output System, ADIOS2. This alpha version is intended to be distributed so users and developers can test the preliminary supported features, provide feedback on the source code, documentation and development flows, and report bugs. This version is not intended for production quality purposes.     
+Initial release of the ADaptable Input Output System, ADIOS, version 2.0.0.alpha. This alpha version is intended to be distributed so users and developers can test the preliminary list of supported features, provide feedback on the source code, documentation, and development flows, and report bugs. This version is not intended for production quality purposes.     
 
 |**Summary**    |                            |
 |:------------- |----------------------------|
@@ -23,7 +23,7 @@ Initial version of the ADaptable Input Output System, ADIOS2. This alpha version
 
 This is list of partial features support in ADIOS 2.0.0.alpha that are included in [ADIOS 1.12](https://www.olcf.ornl.gov/center-projects/adios/). The goal of this list is to provide a simple overview to those familiar with ADIOS. It also provides a roadmap of the features from ADIOS 1.12 to be implemented in the next beta release in December 2017.
 
-| **Feature**   | ADIOS 1.12 | ADIOS 2.0.0.alpha |
+| **Feature**   | ADIOS 1.12 Support | ADIOS 2.0.0.alpha Support |
 | ------------- |:-------------:|:-------------:| 
 | **Write API** |               |               |
 | Local Variable   |   &#9989; (Offsets, LocalDimensions)  | &#9989; (Start, Count)   |
@@ -40,7 +40,7 @@ This is list of partial features support in ADIOS 2.0.0.alpha that are included 
 | Collective Metadata | &#9989;  | &#65794; (see Utils bpmeta)  |
 | BP1 Format    |   &#9989;  | &#9989; (bitmap stats not supported)    |     
 | BP2 Format    |   ---  | (experimental)   |     
-| **I/O Modes** | &#9989; (Transports)  | Partial  |
+| **I/O Modes** | &#9989; (Transports)  | partial  |
 | BP1 File N-to-N   |   &#9989; (POSIX)  | &#9989;   |  
 | BP1 File N-to-M   |   &#9989; (MPI_Aggregate)  | &#65794;  |
 | HDF5   |   &#9989;  | &#9989;  |

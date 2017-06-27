@@ -14,8 +14,8 @@ $ mkdir build
   * `ADIOS_BUILD_EXAMPLES   ` - Build examples
   * `ADIOS_BUILD_TESTING    ` - Build test code
   * `ADIOS_USE_MPI          ` - Enable MPI
-  * `ADIOS_USE_BZip2        ` - Enable [BZip2](http://www.bzip.org/) compression
-  * `ADIOS_USE_ZFP          ` - Enable [ZFP](https://github.com/LLNL/zfp) compression
+  * `ADIOS_USE_BZip2        ` - Enable [BZip2](http://www.bzip.org/) compression (not yet implemented)
+  * `ADIOS_USE_ZFP          ` - Enable [ZFP](https://github.com/LLNL/zfp) compression (not yet implemented)
   * `ADIOS_USE_ADIOS1       ` - Enable the [ADIOS 1.x](https://www.olcf.ornl.gov/center-projects/adios/) engine
   * `ADIOS_USE_DataMan      ` - Enable the DataMan engine for WAN transports
   * `ADIOS_USE_Python       ` - Enable the Python bindings
@@ -29,7 +29,7 @@ In addition, the -DCMAKE_VAR frequent options can be selected:
 Example:
 ```
 $ cd build
-$ cmake -DADIOS_USE_MPI=ON -DADIOS_USE_BZip2=ON -DCMAKE_BUILD_TYPE=Debug ../ADIOS2
+$ cmake -DADIOS_USE_MPI=ON -DCMAKE_BUILD_TYPE=Debug ../ADIOS2
 -- The C compiler identification is GNU 6.3.1
 -- The CXX compiler identification is GNU 6.3.1
 -- Check for working C compiler: /usr/bin/cc
@@ -44,9 +44,6 @@ $ cmake -DADIOS_USE_MPI=ON -DADIOS_USE_BZip2=ON -DCMAKE_BUILD_TYPE=Debug ../ADIO
 -- Detecting CXX compiler ABI info - done
 -- Detecting CXX compile features
 -- Detecting CXX compile features - done
--- Found BZip2: /usr/lib64/libbz2.so (found version "1.0.6") 
--- Looking for BZ2_bzCompressInit
--- Looking for BZ2_bzCompressInit - found
 
 ADIOS2 build configuration:
   C++ Compiler: GNU 6.3.1 
@@ -58,7 +55,7 @@ ADIOS2 build configuration:
     Build Type:   Debug
     Testing: ON
     MPI:     ON
-    BZip2:   ON
+    BZip2:   OFF
     ADIOS1:  OFF
     DataMan: OFF
 

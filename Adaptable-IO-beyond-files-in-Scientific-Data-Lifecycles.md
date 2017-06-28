@@ -10,4 +10,4 @@ We want to create a framework to enable:
 * Expand to other transport mechanisms: Wide-Area-Network (WAN), Remote Direct Memory Access (ibverbs, NVLink, etc.), Shared-Memory
 * Exploit new memory hierarchy in novel hardware architectures: HBM, Burst Buffers, many-cores
 
-This alpha release introduces the ADIOS2 architecture and an Unified Write API that allows users the flexibility to reuse or create solutions to their IO needs. Future plans include supporting all the ADIOS 1.x capabilities, including a Read API that can satisfy and improve data management needs at scale.
+This alpha release introduces the ADIOS2 architecture and a single, unified Write interface that allows users the flexibility to reuse or create solutions to their IO needs. Future plans include supporting all the ADIOS 1.x capabilities, reworking the Read API, and adding new research methods to satisfy and improve data management needs at scale.

@@ -10,15 +10,15 @@ $ git clone https://github.com/ornladios/adios2.git source
 $ mkdir build
 ```
 3. <strong>Configure the project with CMake</strong>. The following options can be specified as `ON` or `OFF` with cmake's `-DVAR=VALUE` syntax, where VAR options are:
-  * `ADIOS_BUILD_SHARED_LIBS` - Build shared libraries (`OFF` for static)
-  * `ADIOS_BUILD_EXAMPLES   ` - Build examples
-  * `ADIOS_BUILD_TESTING    ` - Build test code
-  * `ADIOS_USE_MPI          ` - Enable MPI
-  * `ADIOS_USE_BZip2        ` - Enable [BZip2](http://www.bzip.org/) compression (not yet implemented)
-  * `ADIOS_USE_ZFP          ` - Enable [ZFP](https://github.com/LLNL/zfp) compression (not yet implemented)
-  * `ADIOS_USE_ADIOS1       ` - Enable the [ADIOS 1.x](https://www.olcf.ornl.gov/center-projects/adios/) engine
-  * `ADIOS_USE_DataMan      ` - Enable the DataMan engine for WAN transports
-  * `ADIOS_USE_Python       ` - Enable the Python bindings
+  * `ADIOS2_BUILD_SHARED_LIBS` - Build shared libraries (`OFF` for static)
+  * `ADIOS2_BUILD_EXAMPLES   ` - Build examples
+  * `ADIOS2_BUILD_TESTING    ` - Build test code
+  * `ADIOS2_USE_MPI          ` - Enable MPI
+  * `ADIOS2_USE_BZip2        ` - Enable [BZip2](http://www.bzip.org/) compression (not yet implemented)
+  * `ADIOS2_USE_ZFP          ` - Enable [ZFP](https://github.com/LLNL/zfp) compression (not yet implemented)
+  * `ADIOS2_USE_ADIOS1       ` - Enable the [ADIOS 1.x](https://www.olcf.ornl.gov/center-projects/adios/) engine
+  * `ADIOS2_USE_DataMan      ` - Enable the DataMan engine for WAN transports
+  * `ADIOS2_USE_Python       ` - Enable the Python bindings
 
 <strong>Important, automatic discovery</strong>: ADIOS 2.0 CMake has an AUTO discovery "ON" default option. If a certain dependency is found in the system installation path (_e.g._ /usr/), not a custom one (_e.g._ /home , /opt ) it will turn on installation for that dependency automatically. 
 

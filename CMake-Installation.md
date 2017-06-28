@@ -75,9 +75,9 @@ $ make -j8
 $ make test
 ```
 
-Previous
-[1. Introduction: 1.2 Adaptable IO beyond files in Scientific Data Lifecycles] https://github.com/ornladios/ADIOS2/wiki/Adaptable-IO-beyond-files-in-Scientific-Data-Lifecycles
+Previous  
+[1. Introduction: 1.2 Adaptable IO beyond files in Scientific Data Lifecycles](https://github.com/ornladios/ADIOS2/wiki/Adaptable-IO-beyond-files-in-Scientific-Data-Lifecycles)
 
-Next
+Next  
 [3. ADIOS2 Core Classes: 3.1 Hello ADIOS2 Write Example]( )
 

@@ -8,7 +8,7 @@
 
 3. ADIOS2 Core Classes  
     3.1 [Hello ADIOS2 Write Example](https://github.com/ornladios/ADIOS2/wiki/Hello-ADIOS2-Write-Example)  
-    3.2 [ADIOS Class](https://github.com/ornladios/ADIOS2/wiki/ADIOS-Class)
+    3.2 [ADIOS Class](https://github.com/ornladios/ADIOS2/wiki/ADIOS-Class)  
     3.3 IO Class  
     3.4 Variable Class  
     3.5 Engine Class  

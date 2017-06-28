@@ -1,0 +1,1 @@
+The ADIOS class is the initial point between an application and the ADIOS2 library. 

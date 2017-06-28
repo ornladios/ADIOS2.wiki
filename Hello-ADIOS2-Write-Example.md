@@ -26,4 +26,4 @@ Previous
 [CMake Installation](https://github.com/ornladios/ADIOS2/wiki/CMake-Installation)
 
 Next  
-[ADIOS class]()
+[ADIOS class](https://github.com/ornladios/ADIOS2/wiki/ADIOS-Class)

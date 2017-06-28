@@ -1,5 +1,5 @@
 In order to introduce the classes and application user interface (API). A Hello Write example will illustrate the typical interaction between the ADIOS2 core class components [ADIOS2/examples/hello/bpWriter/helloBPWriter.cpp](https://github.com/ornladios/ADIOS2/blob/master/examples/hello/bpWriter/helloBPWriter.cpp).
-After [compiling with ADIOS_BUILD_EXAMPLES=ON using CMake](https://github.com/ornladios/ADIOS2/wiki/CMake-Installation) in the chosen build directory execute:
+After [compiling with -DADIOS2_BUILD_EXAMPLES=ON using CMake](https://github.com/ornladios/ADIOS2/wiki/CMake-Installation) in the chosen build directory execute:
 ```
 $ cd ./bin 
 $ mpirun -n 8 ./hello_bpWriter

@@ -2,8 +2,9 @@ Exascale computing, Big Data, Internet of Things (IoT), Burst Buffers, High Band
 
 The goal of ADIOS2 is to provide an adaptable and unified framework to aid scientific applications in their data transfer needs going beyond file input/output (IO) storage. As shown in the figure, there are many data challenges in the scientific data life cycle beyond file I/O that ADIOS2 wants to address <a href="http://tinypic.com?ref=2h5k38w" target="_blank"><img src="http://i65.tinypic.com/2h5k38w.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
-We want to create a framework to enable:
+We want to create a framework to provide:
 
+* Custom application management of massive data sets from generation, analysis, movement, to short-term and long-term storage. 
 * Self-describing variable binary-packed (BP) format for quick information extraction
 * Ability to separate and extract relevant information from large data sets for better decision making
 * Ability to make near real-time decisions based on in-transit or in-situ analytics 

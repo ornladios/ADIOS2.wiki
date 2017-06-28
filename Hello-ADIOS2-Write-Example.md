@@ -1,0 +1,1 @@
+In order to introduce the classes and application user interface (API). A Hello Write example will illustrate the typical interaction between the ADIOS2 core class components.

@@ -1,1 +1,0 @@
-Please explain options passed to IO, and illustrate a simple example to understand the expected outcome.

@@ -7,7 +7,7 @@ Initial release of the ADaptable Input Output System, ADIOS, version 2.0.0.alpha
 | Release Date  | June 30th 2017             |
 | Language      | C++11                      |
 | License       | [Apache License v2.0](https://www.apache.org/licenses/LICENSE-2.0)| 
-| Build System  | CMake v3.8.1 (recommended) |
+| Build System  | [CMake v3.8.2](https://cmake.org/download/) (recommended) |
 | Supported 64-bit OS  | Linux |
 |               | Mac OS X El Capitan   |
 |               | Windows 10 |

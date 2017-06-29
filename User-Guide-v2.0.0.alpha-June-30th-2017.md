@@ -19,16 +19,18 @@
     3.5 Engine Class  
     3.6 Transform Class 
 
-4. ADIOS2 Write API  
-    4.1. Engines and Transports IO Parameters or "Knobs"  
-    .  .4.1.1 [BPFileWriter Test Engine](https://github.com/ornladios/ADIOS2/wiki/BPFileWriter-Test-Engine)    
-    .  .4.1.2 [ADIOS1Writer Test Engine](https://github.com/ornladios/ADIOS2/wiki/ADIOS1Writer-Test-Engine)    
-    .  .4.1.3 [HDF5 Test Engine](https://github.com/ornladios/ADIOS2/wiki/HDF5-Test-Engine)  
-    .  .4.1.4 [DataMan Wide Area Network Test Engine](https://github.com/ornladios/ADIOS2/wiki/DataMan-Wide-Area-Network-Test-Engine)
-    
-    4.3. Runtime Config XML File
+4. ADIOS2 Write API Engine and Transport IO Parameters
+    4.1 [BPFileWriter Test Engine](https://github.com/ornladios/ADIOS2/wiki/BPFileWriter-Test-Engine)    
+    4.2 [ADIOS1Writer Test Engine](https://github.com/ornladios/ADIOS2/wiki/ADIOS1Writer-Test-Engine)    
+    4.3 [HDF5Writer Test Engine](https://github.com/ornladios/ADIOS2/wiki/HDF5Writer-Test-Engine)  
+    4.4 [DataManWriter Wide Area Network Test Engine](https://github.com/ornladios/ADIOS2/wiki/DataManWriter-Wide-Area-Network-Test-Engine)
 
-5. ADIOS2 Read API  
+5. ADIOS2 Read API Engine and Transport IO Parameters  
+    5.1 [ADIOS1Reader Test Engine](https://github.com/ornladios/ADIOS2/wiki/ADIOS1Reader-Test-Engine)
+    5.2 [HDF5Reader Test Engine](https://github.com/ornladios/ADIOS2/wiki/HDF5Reader-Test-Engine)
 
-6. Language Bindings  
-    6.1. Python
+6. Runtime Configuration Files
+    6.1 [XML Runtime Configuration File]() 
+
+7. Language Bindings  
+    7.1. [Python Bindings API]()

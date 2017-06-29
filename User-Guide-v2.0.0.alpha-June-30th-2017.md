@@ -8,7 +8,7 @@
     2.1 [CMake Installation](https://github.com/ornladios/ADIOS2/wiki/CMake-Installation)  
     2.2 [Building on Supercomputers]()      
     2.3 [Building Python Bindings]()  
-    2.4 [Tests]()
+    2.4 [Tests]()  
     2.5 [Examples]()
     
 3. ADIOS2 Core Classes  

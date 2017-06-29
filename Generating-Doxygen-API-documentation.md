@@ -1,7 +1,3 @@
-# Documentation for the Adaptable Input / Output System (ADIOS) v2.0
-
-# Generate Doxygen API
-
 1. Requirements (on Linux install them from your package manager):
 	* doxygen http://www.stack.nl/~dimitri/doxygen/
 	* graphviz http://www.graphviz.org/

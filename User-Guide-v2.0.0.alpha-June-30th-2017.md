@@ -20,16 +20,12 @@
     3.6 Transform Class 
 
 4. ADIOS2 Write API  
-    4.1. Engine IO Parameters or "Knobs"  
+    4.1. Engines and Transports IO Parameters or "Knobs"  
     .  .4.1.1 [BPFileWriter Test Engine]( )    
     .  .4.1.2 [ADIOS1Writer Test Engine](https://github.com/ornladios/ADIOS2/wiki/ADIOS1Writer-Test-Engine)    
-    .  .4.1.3 [HDF5 Test Engine]( )  
+    .  .4.1.3 [HDF5 Test Engine](https://github.com/ornladios/ADIOS2/wiki/HDF5-Test-Engine)  
     .  .4.1.4 [DataMan WAN Test Engine]( )
     
-    4.2. IO Transport Parameters or "Knobs"    
-    .  .4.2.1 File  
-    .  .4.2.2 WAN  
-
     4.3. Config XML File  
 
 5. ADIOS2 Read API  

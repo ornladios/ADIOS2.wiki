@@ -19,19 +19,19 @@
     3.5 Engine Class  
     3.6 Transform Class 
 
-4. ADIOS2 Write API Engine and Transport IO Parameters
+4. ADIOS2 Write API Engine and Transport IO Parameters  
     4.1 [BPFileWriter Test Engine](https://github.com/ornladios/ADIOS2/wiki/BPFileWriter-Test-Engine)    
     4.2 [ADIOS1Writer Test Engine](https://github.com/ornladios/ADIOS2/wiki/ADIOS1Writer-Test-Engine)    
     4.3 [HDF5Writer Test Engine](https://github.com/ornladios/ADIOS2/wiki/HDF5Writer-Test-Engine)  
     4.4 [DataManWriter Wide Area Network Test Engine](https://github.com/ornladios/ADIOS2/wiki/DataManWriter-Wide-Area-Network-Test-Engine)
 
-5. ADIOS2 Read API Engine and Transport IO Parameters  
+5. ADIOS2 Read API Engine and Transport IO Parameters    
     5.1 [ADIOS1Reader Test Engine](https://github.com/ornladios/ADIOS2/wiki/ADIOS1Reader-Test-Engine)  
     5.2 [HDF5Reader Test Engine](https://github.com/ornladios/ADIOS2/wiki/HDF5Reader-Test-Engine)  
     5.3 [DataManReader Wide Area Network Test Engine](https://github.com/ornladios/ADIOS2/wiki/DataManReader-Wide-Area-Network-Test-Engine)  
 
-6. Runtime Configuration Files
+6. Runtime Configuration Files  
     6.1 [XML Runtime Configuration File]() 
 
-7. Language Bindings  
+7. Language Bindings    
     7.1. [Python Bindings API]()

@@ -7,7 +7,7 @@ This wiki provides a quick introduction to ADIOS2, Release Notes and User Guide,
    - [CMake Installation](https://github.com/ornladios/ADIOS2/wiki/CMake-Installation)
    - [Hello ADIOS2 Write](https://github.com/ornladios/ADIOS2/wiki/Hello-ADIOS2-Write)
    - Hello ADIOS2 Read
-   - Language Bindings: C, Fortran, Python
+   - Language Bindings: Python, Futures: C and Fortran
    - Generating Doxygen API Documentation
 
 # Release Documents:

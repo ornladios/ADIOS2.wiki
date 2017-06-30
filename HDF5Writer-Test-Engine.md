@@ -1,4 +1,4 @@
-The HDF5Writer program is an example to show how to write data to a hdf5 file using ADIOS2. This program supports parallel HDF5.
+The HDF5Writer program is an example to show how to write data to a hdf5 file using ADIOS2. This program supports parallel HDF5. We have tested with two versions of parallel HDF5, 1.8.16, and 1.10.0, both works.
  
 Source Location: $YOUR_ADIOS2_DIR/examples/hello/hdf5Writer
 

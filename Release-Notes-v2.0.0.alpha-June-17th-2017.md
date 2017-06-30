@@ -3,7 +3,7 @@ Initial release of the ADaptable Input Output System, ADIOS, version 2.0.0.alpha
 |**Summary**    |                            |
 |:------------- |----------------------------|
 | Product Name  | ADIOS2                     | 
-| Version       | 2.0.0.alpha                |
+| Version       | 2.0.0  alpha release       |
 | Release Date  | June 30th 2017             |
 | Language      | C++11                      |
 | License       | [Apache License v2.0](https://www.apache.org/licenses/LICENSE-2.0)| 
@@ -37,6 +37,7 @@ This is list of partial features support in ADIOS 2.0.0.alpha that are included 
 | Transforms    |   &#9989;  | &#65794;  |
 | Config XML    |   &#9989;  | &#9989;   |
 | Threaded Operations   |  &#65794;  | &#9989;  |
+| Time Aggregation      |  &#9989; | &#9989; |
 | Collective Metadata | &#9989;  | &#65794; (see Utils bpmeta)  |
 | BP1 Format    |   &#9989;  | &#9989; (bitmap stats deprecated)    |     
 | BP2 Format    |   ---  | (experimental)   |     

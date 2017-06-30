@@ -1,4 +1,4 @@
-Initial release of the ADaptable Input Output System, ADIOS, version 2.0.0.alpha. This alpha version is intended to be distributed so users and developers can test the preliminary list of supported features, provide feedback on the source code, documentation, and development flows, and report bugs. This version is not intended for production quality purposes.     
+Initial release of the ADaptable Input Output System, ADIOS, version 2.0.0. This an an alpha release intended to be distributed so users and developers can test the preliminary list of supported features, provide feedback on the source code, documentation, API, and development flows, etc., and report bugs. This version is not intended for production quality purposes.     
 
 |**Summary**    |                            |
 |:------------- |----------------------------|
@@ -12,18 +12,20 @@ Initial release of the ADaptable Input Output System, ADIOS, version 2.0.0.alpha
 |               | Mac OS X El Capitan   |
 |               | Windows 10 |
 | Minimum Compiler Versions  | gcc v4.8.1 |
-|               | clang, llvm rev. 179858  |
+|               | clang 3.3 |
 |               | Visual Studio 2015 | 
+|               | Intel 16 |
 | Distributed 3rd Party    | [PyBind11](http://pybind11.readthedocs.io/en/stable/)     |
 |               | [pugixml](http://pugixml.org/) | 
-|               | [gtest](https://github.com/google/googletest/blob/master/googletest/docs/Primer.md) |
-|               | [kwsys](https://github.com/commontk/KWSys) |
+|               | [GoogleTest](https://github.com/google/googletest/blob/master/googletest/docs/Primer.md) |
+|               | [KWSys](https://gitlab.kitware.com/utils/kwsys) |
+|               | [JSON for Modern C++](https://github.com/nlohmann/json) |
 
 # Feature Support
 
-This is list of partial features support in ADIOS 2.0.0.alpha that are included in [ADIOS 1.12](https://www.olcf.ornl.gov/center-projects/adios/). The goal of this list is to provide a simple overview to those familiar with ADIOS. It also provides a roadmap of the features from ADIOS 1.12 to be implemented in the next beta release in December 2017.
+This is list of partial features support in ADIOS 2.0.0 that are included in [ADIOS 1.12](https://www.olcf.ornl.gov/center-projects/adios/). The goal of this list is to provide a simple overview to those familiar with ADIOS. It also provides a roadmap of the features from ADIOS 1.12 to be implemented in the next beta release in December 2017.
 
-| **Feature**   | ADIOS 1.12 Support | ADIOS 2.0.0.alpha Support |
+| **Feature**   | ADIOS 1.12 Support | ADIOS 2.0.0 Support |
 | ------------- |:-------------:|:-------------:| 
 | **Write API** |               |               |
 | Local Variable   |   &#9989; (Offsets, LocalDimensions)  | &#9989; (Start, Count)   |

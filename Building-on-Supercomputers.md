@@ -4,7 +4,7 @@ Please read this section before building ADIOS2 with CMake on a Supercomputer:
 
 1.  **Optimization flags:** for actual performance tests and operations, it is recommended to set -DCMAKE_BUILD_TYPE=Release is explicitly enabled so CMake can turn on appropriate optimization flags. 
 
-1.  **Static/Dynamic build:** In many supercomputers, like [Titan] (https://www.olcf.ornl.gov/kb_articles/compiling-and-node-types/), the default library link behavior is "static", thus ADIOS2 is built statically (libadios2.a) by default. Read the system's documentation to enable dynamic compilation, usually setting an environment variable.  
+1.  **Static/Dynamic build:** In many supercomputers, like [Titan](https://www.olcf.ornl.gov/kb_articles/compiling-and-node-types/), the default library link behavior is "static", thus ADIOS2 is built statically (libadios2.a) by default. Read the system's documentation to enable dynamic compilation, usually setting an environment variable.  
 
 1.  **Big Endian and 32-bit systems:** ADIOS2 hasn't been tested on big endian or 32-bit systems. Please be aware before attempting to run.
 

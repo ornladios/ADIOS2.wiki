@@ -11,7 +11,7 @@ This wiki provides a quick introduction to ADIOS2, Release Notes and User Guide,
    - [Generating Doxygen API Documentation](https://github.com/ornladios/ADIOS2/wiki/Generating-Doxygen-API-documentation)
 
 # Release Documents:
-   - v2.0.0.alpha June 30th, 2017: [Release Notes](https://github.com/ornladios/ADIOS2/wiki/Release-Notes-v2.0.0.alpha-June-17th-2017), [User Guide](https://github.com/ornladios/ADIOS2/wiki/User-Guide-v2.0.0.alpha-June-30th-2017)
+   - v2.0.0.alpha June 30th, 2017: [Release Notes](https://github.com/ornladios/ADIOS2/releases/tag/v2.0.0), [User Guide](https://github.com/ornladios/ADIOS2/wiki/User-Guide-v2.0.0.alpha-June-30th-2017)
       
 # Contributing to ADIOS2
 

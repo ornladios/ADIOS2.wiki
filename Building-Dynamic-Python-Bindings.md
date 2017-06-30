@@ -2,8 +2,8 @@ To enable the Python bindings in ADIOS2, based on [PyBind11](http://pybind11.rea
 
 1. **Dynamic library:** The Python bindings in ADIOS2 require a dynamic library, libadios.so, build. in supercomputers this requires additional steps (like setting an environment variable). See the previous section on [building ADIOS2 on supercomputers](https://github.com/ornladios/ADIOS2/wiki/Building-on-Supercomputers). 
 
-2. **Minimum requirements:**
-    2.1 Python 2.7 and above  
+2. **Minimum requirements:**  
+    2.1 Python 2.7 and above    
     2.2 Corresponding numpy for the Python version used for the build  
     2.3 If building with MPI, make sure mpi4py is compatible with the Python version used for the build. If building a serial version of ADIOS2, mpi4py is not required ( -DADIOS2_USE_MPI=OFF ).
 

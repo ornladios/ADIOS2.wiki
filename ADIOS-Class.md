@@ -1,4 +1,4 @@
-The ADIOS class is the initial point between an application and the ADIOS2 library. 
+The ADIOS class is the initial point between an application and the ADIOS2 library.
 
 From [helloBPWriter.cpp](https://github.com/ornladios/ADIOS2/blob/master/examples/hello/bpWriter/helloBPWriter.cpp)
 

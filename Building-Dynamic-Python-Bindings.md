@@ -13,7 +13,8 @@ To enable the Python bindings in ADIOS2, based on [PyBind11](http://pybind11.rea
     * make sure the generated adios2.so library under
     * make sure the Python interpreter is compatible with the version used for compilation. 
     * try running Python tests with: `make test`
-    * try running the helloBPWriter.py example under ADIOS2/examples/hello/bpWriter, and helloBPTimeWriter.py under ADIOS2/examples/hello/bpTimeWriter
+    * try running the [helloBPWriter.py](https://github.com/ornladios/ADIOS2/blob/master/examples/hello/bpWriter/helloBPWriter.py) example under ADIOS2/examples/hello/bpWriter, and [helloBPTimeWriter.py](https://github.com/ornladios/ADIOS2/blob/master/examples/hello/bpTimeWriter/helloBPTimeWriter.py) under ADIOS2/examples/hello/bpTimeWriter  
+
 
     ```
        > mpirun -n 4 python helloBPWriter.py  

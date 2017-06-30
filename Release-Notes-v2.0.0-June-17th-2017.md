@@ -1,4 +1,4 @@
-Initial release of the ADaptable Input Output System, ADIOS, version 2.0.0. This an an alpha release intended to be distributed so users and developers can test the preliminary list of supported features, provide feedback on the source code, documentation, API, and development flows, etc., and report bugs. This version is not intended for production quality purposes.     
+Initial release of the ADaptable Input Output System, ADIOS, version 2.0.0. This is an alpha release intended to be distributed so users and developers can test the preliminary list of supported features, provide feedback on the source code, documentation, API, and development flows, etc., and report bugs. This version is not intended for production quality purposes.     
 
 |**Summary**    |                            |
 |:------------- |----------------------------|

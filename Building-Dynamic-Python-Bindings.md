@@ -7,7 +7,7 @@ To enable the Python bindings in ADIOS2, based on [PyBind11](http://pybind11.rea
     2.2 Corresponding numpy for the Python version used for the build  
     2.3 If building with MPI, make sure mpi4py is compatible with the Python version used for the build. If building a serial version of ADIOS2, mpi4py is not required ( -DADIOS2_USE_MPI=OFF ).
 
-3. **Running:** if CMake enables Python compilation the adios2.so library containing the Python modules is generated under build/lib or build/lib64 pythonX.X/dist-packages/ 
+3. **Running:** if CMake enables Python compilation, an adios2.so library containing the Python modules is generated under build/lib or build/lib64 pythonX.X/dist-packages/ 
 
     * make sure adios2.so path is under $PYTHONPATH
     * make sure the generated adios2.so library under

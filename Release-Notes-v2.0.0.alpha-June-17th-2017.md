@@ -28,33 +28,33 @@ This is list of partial features support in ADIOS 2.0.0.alpha that are included 
 | **Write API** |               |               |
 | Local Variable   |   &#9989; (Offsets, LocalDimensions)  | &#9989; (Start, Count)   |
 | Global Variable     |   &#9989; (Global)  | &#9989; (Variable)   |
-| Joined Dimensions |   &#65794;  | &#9989; |
+| Joined Dimensions |   X  | &#9989; |
 | Dimension Variable | &#9989; | deprecated |
-| Constant Dimension Variable | &#65794;  | &#9989; |
+| Constant Dimension Variable | X  | &#9989; |
 | Selection |   &#9989;  | partial   |
-| Memory Selection |   &#9989;  | &#65794; |
-| Attributes    |   &#9989;  | &#65794;  |
-| Transforms    |   &#9989;  | &#65794;  |
+| Memory Selection |   &#9989;  | X |
+| Attributes    |   &#9989;  | X  |
+| Transforms    |   &#9989;  | X  |
 | Config XML    |   &#9989;  | &#9989;   |
 | Threaded Operations   |  &#65794;  | &#9989;  |
 | Time Aggregation      |  &#9989; | &#9989; |
-| Collective Metadata | &#9989;  | &#65794; (see Utils bpmeta)  |
+| Collective Metadata | &#9989;  | X (see Utils bpmeta)  |
 | BP1 Format    |   &#9989;  | &#9989; (bitmap stats deprecated)    |     
 | BP2 Format    |   ---  | (experimental)   |     
 | **I/O Modes** | &#9989; (Transports)  | partial  |
 | BP1 File N-to-N   |   &#9989; (POSIX)  | &#9989;   |  
-| BP1 File N-to-M   |   &#9989; (MPI_Aggregate)  | &#65794;  |
+| BP1 File N-to-M   |   &#9989; (MPI_Aggregate)  | X  |
 | HDF5   |   &#9989;  | &#9989;  |
-| WAN (DataMan)         |  &#65794;  | &#9989;  |
+| WAN (DataMan)         |  X  | &#9989;  |
 | **Read API** | &#9989;  | partial wrapper around ADIOS1  |
 | **Utils**   |            | all compatible with ADIOS1.12 |
-| bpmeta   | &#9989;  | &#65794;  |
-| bpls     | &#9989;  | &#65794;  |
-| bpdump   | &#9989;  | &#65794;  |
+| bpmeta   | &#9989;  | X  |
+| bpls     | &#9989;  | X  |
+| bpdump   | &#9989;  | X  |
 | **Language Support**   |
 | C++   | &#9989; through C  | &#9989; native |
 | Python   | &#9989; Cython | &#9989; PyBind11 |
-| C   | &#9989; |  &#65794; |
-| Fortran   | &#9989; |  &#65794; |
+| C   | &#9989; |  X |
+| Fortran   | &#9989; |  X |
 | **Automatic testing**   |
-| gtest   | &#65794; |  &#9989; |
+| gtest   | X |  &#9989; |

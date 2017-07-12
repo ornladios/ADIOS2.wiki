@@ -1,8 +1,8 @@
 The simple way to understand the big picture for the ADIOS2 core classes is to map each class to the actual definition of the ADIOS acronym.
 
-      | ADaptable     | Input/Output     |   System   |
-:-----|:-------------:|:----------------:|:----------:|
-Class | **ADIOS**     |     **IO**       | **Engine** |
+       | ADaptable     | Input/Output     |   System   |
+|:-----|:-------------:|:----------------:|:----------:|
+ Class | **ADIOS**     |     **IO**       | **Engine** |
 
 
 * The ADIOS class is a factory of adaptable IO class objects providing the MPI communicator and runtime setting for all IOs created from this class. 

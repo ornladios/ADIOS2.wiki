@@ -7,4 +7,32 @@ From [helloBPWriter.cpp](https://github.com/ornladios/ADIOS2/blob/master/example
  adios2::ADIOS adios(MPI_COMM_WORLD, adios2::DebugON);
 ```
 
-The adios object is created using a MPI communicator, which determines the scope of the ADIOS library in an MPI applications, and a debug mode flag. The latter is highly recommended to be turned on as it performs additional exception checks that the user can fix in case of an error or ill-formed object. ADIOS2
+The adios object is created passing a **MPI communicator**, which determines the scope of the ADIOS library in an MPI applications, and a **debug mode flag**. Setting the adios2::DebugON is highly recommended as it performs additional exception checks that the user can fix in case of an error or ill-formed object.
+
+
+ADIOS objects can be created in MPI and non-MPI (serial) mode. Optionally, a runtime configuration file can be passed to the constructor indicating the full file path and name. For full doxygen 
+
+Thus, other signatures include:
+
+```c++
+ /** MPI applications */
+ adios2::ADIOS adios("config.xml", MPI_COMM_WORLD, adios2::DebugON);
+
+ /** Non-MPI applications */
+ adios2::ADIOS adios("config.xml", adios2::DebugON);
+ adios2::ADIOS adios;
+```
+
+The ADIOS class is the factory of IO classes and many IO objects can be created from within the scope of an ADIOS objects. Many ADIOS object can coexist in an application, but users must be extremely careful not to create a conflict between system level input/output unique identifiers: file names, IP address and port, MPI Send/Receive Rank and Tag.
+
+To create, or invoke and existing one created from a runtime config file, a single IO object, each ADIOS object calls the following function:
+
+```c++
+adios2::IO &bpIO = adios.DeclareIO("BPFile_N2N");
+```
+
+This function returns a reference to an existing IO class object. Name identifier must be unique for each IO.
+Each resulting IO object is self-managed, thus the ADIOS class creates an adaptable way to perform orthogonal input output operations.
+
+Next:
+[IO Class](https://github.com/ornladios/ADIOS2/wiki/IO-Class)

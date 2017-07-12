@@ -23,19 +23,22 @@ Set parameters understood by the particular chosen Engine
         {"MaxBufferSize","2Gb"}, {"BufferGrowthFactor", "1.5" } } );
 ```
 
-Add transports and their specific parameters. AddTransport returns a unsigned int handler for each transport that can be used with the Engine Close function at different times.
+Add transports and their specific parameters. AddTransport returns a unsigned int handler for each transport that can be used with the Engine Close function at different times. AddTransport must provide library specific settings that the low-level system library interface allows. This is expected to be more complex as new modes of transport are allowed beyond files.
+
 ```c++
-    const unsigned int file1 = bpIO.AddTransport( "File", 
-                                                  { {"library", "fstream"}, {"fname","file1" } );
-    const unsigned int file2 = bpIO.AddTransport( "File", 
-                                                  { {"library", "POSIX"}, {"fname","file2" } );
+    const unsigned int file1 = 
+        bpIO.AddTransport( "File", { {"library", "fstream"}, {"fname","file1" } );
+                                                  
+    const unsigned int file2 = 
+        bpIO.AddTransport( "File", { {"library", "POSIX"}, {"fname","file2" } );
+                                                  
 ```
 
 DefineVariable is a template function that allows subscribing self-describing data returning a reference to a Variable class object. The user must provide the dimensions: MPI global: shape, MPI local: start and offset. ADIOS2 only supports high-performance computing (HPC) 1D data arrays. 
 
 ```c++        
-    /**  Example: global array : name, { shape (total) }, { start (local) }, { count
-         * (local) }, all are constant dimensions */
+    /**  Example: global array : name, { shape (total) }, { start (local) }, 
+         { count (local) }, all are constant dimensions */
      adios2::Variable<float> &bpFloats = bpIO.DefineVariable<float>(
        "bpFloats", {size * Nx}, {rank * Nx}, {Nx}, adios2::ConstantDims);
 ```

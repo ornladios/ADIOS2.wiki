@@ -34,5 +34,5 @@ adios2::IO &bpIO = adios.DeclareIO("BPFile_N2N");
 This function returns a reference to an existing IO class object. Name identifier must be unique for each IO.
 Each resulting IO object is self-managed, thus the ADIOS class creates an adaptable way to perform orthogonal input output operations.
 
-Next:
+Next:  
 [IO Class](https://github.com/ornladios/ADIOS2/wiki/IO-Class)

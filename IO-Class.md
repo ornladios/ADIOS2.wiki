@@ -11,7 +11,7 @@ The main API functions can be provided by the code:
     bpIO.SetEngine("BPFileWriter");
 ```
 
-* Set Engine specific parameters
+* Set Engine specific parameters:
 ```c++
     bpIO.SetParameters( { {"Threads", "4"}, 
         {"ProfilingUnits", "Milliseconds"}, {"MaxBufferSize","2Gb"}, 
@@ -28,7 +28,7 @@ The main API functions can be provided by the code:
         bpIO.AddTransport( "File", { {"library", "POSIX"}, {"fname","file2" } );                                                  
 ```
 
-* Define Variables: the template function DefineVariable allows subscribing self-describing data returning a reference to a Variable class object. The user must provide the dimensions: MPI global: shape, MPI local: start and offset. ADIOS2 only supports high-performance computing (HPC) 1D data arrays. 
+* Define Variables: the template function DefineVariable allows subscribing self-describing data returning a reference to a Variable class object. The user must provide the dimensions: MPI global: shape, MPI local: start and offset. ADIOS2 only supports high-performance computing (HPC) 1D data arrays. Note: data is not passed at this stage. This is done by the Engine Write and Read APIs. 
 
 ```c++        
     /**  Example: global array : name, { shape (total) }, { start (local) }, 

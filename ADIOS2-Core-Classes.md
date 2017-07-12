@@ -1,6 +1,7 @@
 The simple way to understand the big picture for the ADIOS2 core classes is to map each class to the actual definition of the ADIOS acronym.
 
-      | ADaptable     | Input/Output     | System |  
+      | ADaptable     | Input/Output     |   System   |  
+      |:-------------:|:----------------:|:----------:|
 Class | **ADIOS**     |     **IO**       | **Engine** |
 
 

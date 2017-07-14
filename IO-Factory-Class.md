@@ -46,14 +46,15 @@ The main API functions can be provided by the code:
 ```c++        
     /** Signature */
     template <class T>
-    adios2::IO::Variable<T>& DefineVariable<T>(const std::string &name, const Dims shape = {},
-           const Dims start = {}, const Dims count = {}, const bool constantShape = false);
+    adios2::IO::Variable<T>& DefineVariable<T>(const std::string &name, 
+        const Dims shape = {}, const Dims start = {}, 
+        const Dims count = {}, const bool constantShape = false);
                                 
     /**  Example */ 
     /** global array of floats: name, { shape (total) }, { start (local) }, 
-         { count (local) }, all are constant dimensions */
+        { count (local) }, all are constant dimensions */
      adios2::Variable<float> &bpFloats = bpIO.DefineVariable<float>(
-       "bpFloats", {size * Nx}, {rank * Nx}, {Nx}, adios2::ConstantDims);
+         "bpFloats", {size * Nx}, {rank * Nx}, {Nx}, adios2::ConstantDims);
 ```
 
 Next:

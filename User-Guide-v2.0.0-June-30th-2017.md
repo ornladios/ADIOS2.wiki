@@ -14,11 +14,11 @@
 3. ADIOS2 Core Classes  
     3.1 [Hello ADIOS2 Write Example](https://github.com/ornladios/ADIOS2/wiki/Hello-ADIOS2-Write-Example)  
     3.2 [Core Classes Overview](https://github.com/ornladios/ADIOS2/wiki/ADIOS2-Core-Classes-Overview)  
-    3.3 [ADIOS Class](https://github.com/ornladios/ADIOS2/wiki/ADIOS-Class)  
-    3.4 [IO Class](https://github.com/ornladios/ADIOS2/wiki/IO-Class)  
-    3.5 Variable Class  
-    3.6 Engine Class  
-    3.7 Transform Class 
+    3.3 [ADIOS Factory Class](https://github.com/ornladios/ADIOS2/wiki/ADIOS-Factory-Class)  
+    3.4 [IO Factory Class](https://github.com/ornladios/ADIOS2/wiki/IO-Factory-Class)  
+    3.5 [Variable Template Class](https://github.com/ornladios/ADIOS2/wiki/Variable-Template-Class)  
+    3.6 [Engine Abstract Class](https://github.com/ornladios/ADIOS2/wiki/Engine-Abstract-Class)  
+    3.7 [Transform Abstract Class](https://github.com/ornladios/ADIOS2/wiki/Transform-Abstract-Class)  
 
 4. ADIOS2 Write API Engine and Transport IO Parameters  
     4.1 [BPFileWriter Test Engine](https://github.com/ornladios/ADIOS2/wiki/BPFileWriter-Test-Engine)    

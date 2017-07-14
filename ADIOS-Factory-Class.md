@@ -51,4 +51,4 @@ This function returns a reference to an existing IO class object that lives insi
 Each resulting IO object is self-managed and independent, thus providing an adaptable way to perform different kinds of I/O operations.
 
 Next:  
-[IO Class](https://github.com/ornladios/ADIOS2/wiki/IO-Class)
+[IO Factory Class](https://github.com/ornladios/ADIOS2/wiki/IO-Factory-Class)

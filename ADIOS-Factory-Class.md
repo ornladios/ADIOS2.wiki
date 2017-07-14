@@ -34,7 +34,7 @@ ADIOS objects can be created in MPI and non-MPI (serial) mode. Optionally, a run
     adios2::ADIOS adios; // Do not use (), as enforced by C++.
 ```
 
-** Declaring IO objects **: The ADIOS class is the factory of IO classes and many IO objects can be created from within the scope of an ADIOS objects. Many ADIOS object can coexist in an application, but users must be extremely careful not to create conflicts between system level unique I/O identifiers: file names, IP address and port, MPI Send/Receive message rank and tag, etc.
+**Declaring IO objects**: The ADIOS class is the factory of IO classes and many IO objects can be created from within the scope of an ADIOS objects. Many ADIOS object can coexist in an application, but users must be extremely careful not to create conflicts between system level unique I/O identifiers: file names, IP address and port, MPI Send/Receive message rank and tag, etc.
 
 To create a single IO object or invoke and existing one created from a runtime config file, each ADIOS object calls the DeclareIO function:
 

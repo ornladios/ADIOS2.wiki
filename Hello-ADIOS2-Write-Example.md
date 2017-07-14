@@ -22,8 +22,6 @@ drwxr-xr-x 4 wfg users 4096 May  4 15:22 ..
 
 The following sections brake up the hello example to explain the role of each ADIOS2 class. 
 
-Previous  
-[CMake Installation](https://github.com/ornladios/ADIOS2/wiki/CMake-Installation)
 
 Next  
-[ADIOS class](https://github.com/ornladios/ADIOS2/wiki/ADIOS-Class)
+[Core Classes Overview](https://github.com/ornladios/ADIOS2/wiki/ADIOS2-Core-Classes-Overview)

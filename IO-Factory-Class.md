@@ -59,7 +59,7 @@ The main API functions can be provided by the code:
          "bpFloats", {size * Nx}, {rank * Nx}, {Nx}, adios2::ConstantDims);
 ```
 
-* **Factory of Engine objects using Open**: the Open function creates a new derived object of the abstract Engine class. The resulting derived class depends on the IO::SetEngine function. Engine polymorphism is handle using std::shared_ptr<Engine> smart pointers, which allows subscribing new derived Engine types without changing the basic API.
+* **Factory of derived Engine objects using Open**: the Open function creates a new derived object of the abstract Engine class. The resulting derived class depends on the IO::SetEngine function. Engine polymorphism is handle using std::shared_ptr<Engine> smart pointers, which allows subscribing new derived Engine types without changing the basic API.
 
 ```c++        
     /** Signatures */
@@ -72,8 +72,15 @@ The main API functions can be provided by the code:
         const adios2::OpenMode openMode);
     
     /** Example */
-   
+    /** Engine derived class, spawned to start IO operations */
+    std::shared_ptr<Engine> bpWriter = bpIO.Open("myVector.bp", adios2::OpenMode::Write);
 
+    /** It is good practice to check the std::shared_ptr<Engine> */
+    if (!bpWriter)
+    {
+        throw std::ios_base::failure("ERROR: bpWriter not created at Open\n");
+                
+    }
 ```
 
 Next:

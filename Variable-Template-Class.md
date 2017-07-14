@@ -2,7 +2,9 @@ The Variable&lt;T&gt; template class is the link between a particular variable d
 
 Each IO object creates a set of Variable objects with a unique name using the template function [DeclareVariable&lt;T&gt;](https://github.com/ornladios/ADIOS2/wiki/IO-Factory-Class)
 
-**Supported types**: currently, only primitive types are supported in ADIOS2 with plans to extend to plain-old-data (POD) struct data types. Therefore, acceptable values for T in Variable&lt;T&gt; are:
+#Variables by Data Types
+
+Currently, only primitive types are supported in ADIOS2 with plans to extend to plain-old-data (POD) struct data types. Therefore, acceptable values for T in Variable&lt;T&gt; are:
 ```c++
 char  
 unsigned char  
@@ -21,7 +23,8 @@ std::complex<float>
 std::complex<double>  
 std::complex<long double>  
 ```
-Any fixed width size integer defined in header &lt;cstdint&gt; should map to any of the primitive types above depending on the system. In 64-bit systems: ```std::uint32_t -> unsigned int``` or ```std::int64_t -> long int```
+Any fixed width size integer defined in header &lt;cstdint&gt; should map to any of the primitive types above depending on the system. In 64-bit systems: ```std::uint32_t -> unsigned int``` or ```std::int64_t -> long int```.  
 
-**Variable Shape Type**: ADIOS2 is designed out-of-the-box for MPI applications 
+#Variables by Shape Types  
+   ADIOS2 is designed out-of-the-box for MPI applications 
 

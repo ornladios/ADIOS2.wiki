@@ -8,7 +8,7 @@ The main API functions can be provided by the code:
 
 # Set a Particular Engine  
   
-    Engines are the objects doing the actual systems executing the heavy I/O operations. Each IO must select the type of Engine depending on the application needs through the SetEngine function. BPFileWriter is the default for any application using ADIOS2.
+Engines are the objects doing the actual systems executing the heavy I/O operations. Each IO must select the type of Engine depending on the application needs through the SetEngine function. BPFileWriter is the default for any application using ADIOS2.
 
 ```c++
     /** Signature */
@@ -20,7 +20,7 @@ The main API functions can be provided by the code:
 
 # Set Engine Parameters   
 
-    Each Engine allows the user to fine tune parameter for the execution of buffering and output tasks. These are set by the IO SetParameters functions in a "key" "value" pair style. For a list of parameters allowed fro each engine see Chapters 4 and 5.
+Each Engine allows the user to fine tune parameter for the execution of buffering and output tasks. These are set by the IO SetParameters functions in a "key" "value" pair style. For a list of parameters allowed fro each engine see Chapters 4 and 5.
  
 ```c++
     /** Signature */
@@ -35,7 +35,7 @@ The main API functions can be provided by the code:
 
 # **Add Transports**   
 
-    The AddTransport function returns a unsigned int handler for each transport that can be used with the Engine Close function at different times. AddTransport must provide library specific settings that the low-level system library interface allows. This is expected to be more complex as new modes of transport are allowed beyond files.
+The AddTransport function returns an unsigned int handler for each transport that can be used with the Engine Close function at different times. AddTransport must provide library specific settings that the low-level system library interface allows. These options are expected to become more complex as new modes of transport are allowed beyond files (_e.g._ RDMA).
 
 ```c++
     /** Signature */
@@ -52,7 +52,7 @@ The main API functions can be provided by the code:
 
 # **Factory of Variable objects** 
 
-    The template function DefineVariable$lt;T$gt; allows subscribing self-describing data into ADIOS2 by returning a reference to a Variable class object whose scope is the same as the IO object that created it. The user must provide the dimensions: MPI global: shape, MPI local: start and offset. ADIOS2 only supports high-performance computing (HPC) arrays of primitive types including std::complex$lt;T$gt; types. Note: actual data is not passed at this stage. This is done by the Engine Write and Read APIs. 
+The template function DefineVariable$lt;T$gt; allows subscribing self-describing data into ADIOS2 by returning a reference to a Variable class object whose scope is the same as the IO object that created it. The user must provide the dimensions: MPI global: shape, MPI local: start and offset. ADIOS2 only supports high-performance computing (HPC) arrays of primitive types including std::complex$lt;T$gt; types. Note: actual data is not passed at this stage. This is done by the Engine Write and Read APIs. 
 
 ```c++        
     /** Signature */
@@ -70,7 +70,7 @@ The main API functions can be provided by the code:
 
 # Factory of derived Engine objects  
 
-    The Open function creates a new derived object of the abstract Engine class. The resulting derived class depends on the IO::SetEngine function. Engine polymorphism is handle using std::shared_ptr<Engine> smart pointer, which allows subscribing future derived Engine types without changing the basic API.
+The Open function creates a new derived object of the abstract Engine class. The resulting derived class depends on the IO::SetEngine function. Engine polymorphism is handle using std::shared_ptr<Engine> smart pointer, which allows subscribing future derived Engine types without changing the basic API.
 
 ```c++        
     /** Signatures */

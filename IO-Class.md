@@ -6,21 +6,34 @@ The IO class is the connection between how applications set up their input/outpu
 
 The main API functions can be provided by the code:
 
-* Set a particular engine -> BPFileWriter is also the default 
+* **Set a particular engine** -> BPFileWriter is also the default 
 ```c++
+    /** Signature */
+    void adios2::IO::SetEngine( const std::string engineType ); 
+
+    /** Example */
     bpIO.SetEngine("BPFileWriter");
 ```
 
-* Set Engine specific parameters:
+* **Set Engine specific parameters**: these are related to Engine execution buffering and output options. For a list of parameters allowed fro each engine see Chapters 4 and 5.
+ 
 ```c++
+    /** Signature */
+    void adios2::IO::SetParameters( const std::map<std::string,std::string>& parameters );
+
+    /** Example */
     bpIO.SetParameters( { {"Threads", "4"}, 
         {"ProfilingUnits", "Milliseconds"}, {"MaxBufferSize","2Gb"}, 
         {"BufferGrowthFactor", "1.5" } } );
 ```
 
-* Add Transports: AddTransport returns a unsigned int handler for each transport that can be used with the Engine Close function at different times. AddTransport must provide library specific settings that the low-level system library interface allows. This is expected to be more complex as new modes of transport are allowed beyond files.
+* **Add Transports**: the AddTransport function returns a unsigned int handler for each transport that can be used with the Engine Close function at different times. AddTransport must provide library specific settings that the low-level system library interface allows. This is expected to be more complex as new modes of transport are allowed beyond files.
 
 ```c++
+    /** Signature */
+    unsigned int adios2::IO::AddTransport( const std::string transportType, const std::map<std::string,std::string>& parameters );
+    
+    /** Examples */
     const unsigned int file1 = 
         bpIO.AddTransport( "File", { {"library", "fstream"}, {"fname","file1" } );
                                                   
@@ -28,11 +41,20 @@ The main API functions can be provided by the code:
         bpIO.AddTransport( "File", { {"library", "POSIX"}, {"fname","file2" } );                                                  
 ```
 
-* Define Variables: the template function DefineVariable allows subscribing self-describing data returning a reference to a Variable class object. The user must provide the dimensions: MPI global: shape, MPI local: start and offset. ADIOS2 only supports high-performance computing (HPC) 1D data arrays. Note: data is not passed at this stage. This is done by the Engine Write and Read APIs. 
+* **Define Variables**: the template function DefineVariable allows subscribing self-describing data returning a reference to a Variable class object. The user must provide the dimensions: MPI global: shape, MPI local: start and offset. ADIOS2 only supports high-performance computing (HPC) 1D data arrays of primitve types including std::complex<T> types. Note: data is not passed at this stage. This is done by the Engine Write and Read APIs. 
 
 ```c++        
-    /**  Example: global array : name, { shape (total) }, { start (local) }, 
+    /** Signature */
+    template <class T>
+    adios2::IO::Variable<T>& DefineVariable<T>(const std::string &name, const Dims shape = {},
+           const Dims start = {}, const Dims count = {}, const bool constantShape = false);
+                                
+    /**  Example */ 
+    /** global array of floats: name, { shape (total) }, { start (local) }, 
          { count (local) }, all are constant dimensions */
      adios2::Variable<float> &bpFloats = bpIO.DefineVariable<float>(
        "bpFloats", {size * Nx}, {rank * Nx}, {Nx}, adios2::ConstantDims);
 ```
+
+Next:
+[Abstract Engine Class](https://github.com/ornladios/ADIOS2/wiki/Engine-Abstract-Class)

@@ -85,4 +85,4 @@ The main API functions can be provided by the code:
 ```
 
 Next:  
-[Variable<T> Template Class](https://github.com/ornladios/ADIOS2/wiki/Variable-Template-Class)
+[Variable&lt;T&gt; Template Class](https://github.com/ornladios/ADIOS2/wiki/Variable-Template-Class)

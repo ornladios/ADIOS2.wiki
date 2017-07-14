@@ -6,8 +6,7 @@ The simple way to understand the big picture for the ADIOS2 core classes is to m
 | Class        | **ADIOS**     |     **IO**       | **Engine** |
 
 
-
-ADIOS2's application programming interface (API) is fully object-oriented. The following figure depicts the class hierarchy in applications interfacing with the ADIOS2 library. <a href="http://tinypic.com?ref=jhao2v" target="_blank"><img src="http://i65.tinypic.com/jhao2v.png" border="0" alt="Image and video hosting by TinyPic"></a>
+ADIOS2's application programming interface (API) is fully object-oriented. The following figure depicts the class hierarchy from the application's point of view. <a href="http://tinypic.com?ref=jhao2v" target="_blank"><img src="http://i65.tinypic.com/jhao2v.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
 * **ADIOS**: the ADIOS class is a factory of adaptable IO class objects providing the MPI communicator and runtime settings through a configuration file (optional) for the IOs created from this class. IO class objects must have unique names within the scope of the ADIOS class object that created them with the DeclareIO function.  
 

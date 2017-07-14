@@ -23,7 +23,7 @@ std::complex<float>
 std::complex<double>  
 std::complex<long double>  
 ```
-Any fixed width size integer defined in header &lt;cstdint&gt; should map to any of the primitive types above depending on the system. In 64-bit systems: ```uint32_t -> unsigned int```, ```std::int64_t -> long int```.  
+Any fixed width size integer defined in header ```&lt;cstdint&gt;``` should map to any of the primitive types above depending on the system. In 64-bit systems: ```uint32_t -> unsigned int```, ```std::int64_t -> long int```.  
 
 
 # Variables by Shape Types  

@@ -4,7 +4,7 @@ This wiki provides a quick introduction to ADIOS2, Release Notes and User Guide,
 **Contents:**
 
 # Quick Start for the Impatient
-   - [CMake Installation](https://github.com/ornladios/ADIOS2/wiki/CMake-Installation)
+   - [Building and Installing with CMake](https://github.com/ornladios/ADIOS2/wiki/Building-and-installing-with-CMake)
    - [Hello ADIOS2 Write Example](https://github.com/ornladios/ADIOS2/wiki/Hello-ADIOS2-Write-Example)
    - Hello ADIOS2 Read
    - Language Bindings: Python, Futures: C and Fortran

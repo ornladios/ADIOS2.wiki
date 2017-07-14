@@ -43,7 +43,7 @@ The main API functions can be provided by the code:
         bpIO.AddTransport( "File", { {"library", "POSIX"}, {"fname","file2" } );                                                  
 ```
 
-* **Define Variables**: the template function DefineVariable allows subscribing self-describing data returning a reference to a Variable class object. The user must provide the dimensions: MPI global: shape, MPI local: start and offset. ADIOS2 only supports high-performance computing (HPC) 1D data arrays of primitve types including std::complex<T> types. Note: data is not passed at this stage. This is done by the Engine Write and Read APIs. 
+* **Factory of Variable objects**: the template function DefineVariable allows subscribing self-describing data returning a reference to a Variable class object. The user must provide the dimensions: MPI global: shape, MPI local: start and offset. ADIOS2 only supports high-performance computing (HPC) 1D data arrays of primitve types including std::complex<T> types. Note: data is not passed at this stage. This is done by the Engine Write and Read APIs. 
 
 ```c++        
     /** Signature */
@@ -57,6 +57,23 @@ The main API functions can be provided by the code:
         { count (local) }, all are constant dimensions */
      adios2::Variable<float> &bpFloats = bpIO.DefineVariable<float>(
          "bpFloats", {size * Nx}, {rank * Nx}, {Nx}, adios2::ConstantDims);
+```
+
+* **Factory of Engine objects using Open**: the Open function creates a new derived object of the abstract Engine class. The resulting derived class depends on the IO::SetEngine function. Engine polymorphism is handle using std::shared_ptr<Engine> smart pointers, which allows subscribing new derived Engine types without changing the basic API.
+
+```c++        
+    /** Signatures */
+    /** Provide a new MPI communicator other than from ADIOS->IO->Engine */
+    std::shared_ptr<Engine> adios2::IO::Open( const std::string& name, 
+        const adios2::OpenMode openMode, MPI_Comm mpiComm );
+
+    /** Reuse the MPI communicator from ADIOS->IO->Engine or non-MPI serial mode */
+    std::shared_ptr<Engine> adios2::IO::Open( const std::string& name, 
+        const adios2::OpenMode openMode);
+    
+    /** Example */
+   
+
 ```
 
 Next:

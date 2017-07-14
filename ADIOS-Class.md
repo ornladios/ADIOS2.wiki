@@ -9,13 +9,13 @@ From [helloBPWriter.cpp](https://github.com/ornladios/ADIOS2/blob/master/example
 
 The adios object is created passing a **MPI communicator**, which determines the scope of the ADIOS library in an MPI applications, and a **debug mode flag**. Setting the adios2::DebugON is highly recommended as it performs additional exception checks that the user can fix in case of an error or ill-formed object.
 
-ADIOS objects can be created in MPI and non-MPI (serial) mode. Optionally, a runtime configuration file can be passed to the constructor indicating the full file path and name.
+ADIOS objects can be created in MPI and non-MPI (serial) mode. Optionally, a runtime configuration file can be passed to the constructor indicating the full file path and name. Thus the following constructors are allowed in:
 
-Thus, signatures include:
-
-MPI applications:
+**MPI applications**
 ```c++
-    adios2::ADIOS (const std::string configFile, MPI_COMM mpiCommunicator, const bool debugMode = false );
+    /** Constructors */
+    adios2::ADIOS (const std::string configFile, MPI_COMM mpiCommunicator, 
+                   const bool debugMode = false );
     adios2::ADIOS (MPI_COMM mpiCommunicator, const bool debugMode = false );
 
     /** Examples */
@@ -23,8 +23,9 @@ MPI applications:
     adios2::ADIOS adios("config.xml", MPI_COMM_WORLD, adios2::DebugON);
 ```
 
-Non-MPI applications:
+**Non-MPI applications**
 ```c++
+    /** Constructors */
     adios2::ADIOS (const std::string configFile, const bool debugMode = false );
     adios2::ADIOS (const bool debugMode = false );
 

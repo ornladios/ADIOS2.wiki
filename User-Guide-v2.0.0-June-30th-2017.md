@@ -32,7 +32,7 @@
     5.3 [DataManReader Wide Area Network Test Engine](https://github.com/ornladios/ADIOS2/wiki/DataManReader-Wide-Area-Network-Test-Engine)  
 
 6. Runtime Configuration Files  
-    6.1 [XML Runtime Configuration File]() 
+    6.1 XML Runtime Configuration File
 
 7. Language Bindings    
-    7.1. [Python Bindings API]()
+    7.1. Python Bindings API

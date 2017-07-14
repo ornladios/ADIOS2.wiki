@@ -1,1 +1,1 @@
-The Variable<T> template class
+The ```Variable<T>``` template class

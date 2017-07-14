@@ -1,6 +1,6 @@
 The Variable&lt;T&gt; template class is the link between a particular variable data array coming an application and the self-describing information provided to the ADIOS2 library for I/O operations.
 
-Each IO object creates a set of Variable objects with a unique name using the template function [DeclareVariable&lt;T&gt;](https://github.com/ornladios/ADIOS2/wiki/IO-Factory-Class#factory-of-variable-objects)
+Each IO object creates a set of Variable objects with a unique name using the [IO::DeclareVariable&lt;T&gt;](https://github.com/ornladios/ADIOS2/wiki/IO-Factory-Class#factory-of-variable-objects) template function. 
 
 # Variables by Data Types
 

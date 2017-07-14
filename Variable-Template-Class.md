@@ -28,7 +28,7 @@ Any fixed width size integer defined in header &lt;cstdint&gt; should map to any
 
 # Variables by Shape Types  
 
-    ADIOS2 is designed out-of-the-box for MPI applications. Thus different application data shape types must be covered depending on their scope in a MPI application. The shape type is defined at creation from the IO object by providing the dimensions: shape, start, count in the [IO::DeclareVariable&lt;T&gt;](https://github.com/ornladios/ADIOS2/wiki/IO-Factory-Class#factory-of-variable-objects) template function. The supported Variables by shape types can be classified as:
+ADIOS2 is designed out-of-the-box for MPI applications. Thus different application data shape types must be covered depending on their scope in a MPI application. The shape type is defined at creation from the IO object by providing the dimensions: shape, start, count in the [IO::DeclareVariable&lt;T&gt;](https://github.com/ornladios/ADIOS2/wiki/IO-Factory-Class#factory-of-variable-objects) template function. The supported Variables by shape types can be classified as:
 
 1. Global Value  
 1. Global Array  

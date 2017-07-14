@@ -55,7 +55,7 @@ The main API functions can be provided by the code:
     /**  Example */ 
     /** global array of floats: name, { shape (total) }, { start (local) }, 
         { count (local) }, all are constant dimensions */
-     adios2::Variable<float> &bpFloats = bpIO.DefineVariable<float>(
+    adios2::Variable<float> &bpFloats = bpIO.DefineVariable<float>(
          "bpFloats", {size * Nx}, {rank * Nx}, {Nx}, adios2::ConstantDims);
 ```
 
@@ -73,7 +73,8 @@ The main API functions can be provided by the code:
     
     /** Example */
     /** Engine derived class, spawned to start IO operations */
-    std::shared_ptr<Engine> bpWriter = bpIO.Open("myVector.bp", adios2::OpenMode::Write);
+    std::shared_ptr<Engine> bpWriter = bpIO.Open("myVector.bp", 
+        adios2::OpenMode::Write);
 
     /** It is good practice to check the std::shared_ptr<Engine> */
     if (!bpWriter)

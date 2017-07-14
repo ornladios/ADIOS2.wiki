@@ -1,12 +1,11 @@
 The simple way to understand the big picture for the ADIOS2 core classes is to map each class to the actual definition of the ADIOS acronym.
 
-<center>  
 
 |              | ADaptable     | Input/Output     |   System   |
 |:-------------|:-------------:|:----------------:|:----------:|
 | Class        | **ADIOS**     |     **IO**       | **Engine** |
 
-</center>
+
 
 ADIOS2's application programming interface (API) is fully object-oriented. The following figure depicts the class hierarchy in applications interfacing with the ADIOS2 library. <a href="http://tinypic.com?ref=jhao2v" target="_blank"><img src="http://i65.tinypic.com/jhao2v.png" border="0" alt="Image and video hosting by TinyPic"></a>
 

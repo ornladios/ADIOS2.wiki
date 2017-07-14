@@ -5,7 +5,7 @@
     1.2 [Adaptable IO beyond files in Scientific Data Lifecycles](https://github.com/ornladios/ADIOS2/wiki/Adaptable-IO-beyond-files-in-Scientific-Data-Lifecycles)
 
 2. Installation  
-    2.1 [CMake Installation](https://github.com/ornladios/ADIOS2/wiki/CMake-Installation)  
+    2.1 [Building and Installing with CMake](https://github.com/ornladios/ADIOS2/wiki/Building-and-installing-with-CMake)  
     2.2 [Building on HPC Systems](https://github.com/ornladios/ADIOS2/wiki/Building-on-HPC-Systems)      
     2.3 [Building Dynamic Python Bindings](https://github.com/ornladios/ADIOS2/wiki/Building-Dynamic-Python-Bindings)  
     2.4 [Tests]()  

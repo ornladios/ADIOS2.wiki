@@ -19,7 +19,8 @@ The main API functions can be provided by the code:
  
 ```c++
     /** Signature */
-    void adios2::IO::SetParameters( const std::map<std::string,std::string>& parameters );
+    void adios2::IO::SetParameters( 
+        const std::map<std::string,std::string>& parameters );
 
     /** Example */
     bpIO.SetParameters( { {"Threads", "4"}, 
@@ -31,7 +32,8 @@ The main API functions can be provided by the code:
 
 ```c++
     /** Signature */
-    unsigned int adios2::IO::AddTransport( const std::string transportType, const std::map<std::string,std::string>& parameters );
+    unsigned int adios2::IO::AddTransport( const std::string transportType,                 
+       const std::map<std::string,std::string>& parameters );
     
     /** Examples */
     const unsigned int file1 = 

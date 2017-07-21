@@ -9,4 +9,4 @@
 	$ doxygen
 	``` 
 
-A ADIOS2/doc/html directory is generated, open any .html file inside this directory (_e.g._ index.html) in your favorite browser.
+A "ADIOS2/doc/html" directory is generated, open any .html file inside this directory (_e.g._ index.html) on your favorite browser.

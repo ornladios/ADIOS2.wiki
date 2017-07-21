@@ -5,6 +5,7 @@ Each IO object creates a set of Variable objects with a unique name using the [I
 # Variables by Data Types
 
 Currently, only primitive types used in HPC applications are supported in ADIOS2 with plans to extend to plain-old-data (POD) struct data types. Therefore, acceptable values for T in Variable&lt;T&gt; are:
+
 ```c++
 char  
 unsigned char  
@@ -23,7 +24,9 @@ std::complex<float>
 std::complex<double>  
 std::complex<long double>  
 ```
-Any fixed width size integer defined in header &lt;cstdint&gt; should map to any of the primitive types above depending on the system. In 64-bit systems: ```uint32_t -> unsigned int```, ```std::int64_t -> long int or long long int```.  
+Any fixed width size integer defined in header &lt;cstdint&gt; should map to any of the primitive types above depending on the system. In 64-bit systems: ```uint32_t -> unsigned int```, ```std::int64_t -> long int or long long int```. 
+
+**Important:** it's recommended to be consistent when using types for portability. If data is defined as a  fixed-width integer, define variables in ADIOS2 using a fixed-width type, _e.g._  for int32_t data use DefineVariable&lt;int32_t&gt;. Mapping to a primitive variable is already handle automatically by the compiler.
 
 
 # Variables by Shape Types  

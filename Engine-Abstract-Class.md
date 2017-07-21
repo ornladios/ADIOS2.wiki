@@ -1,4 +1,4 @@
-The Engine abstract class serves as the Base class for the classes defining the actual IO System executing the heavy-load tasks done at Open, Write, Advance, Read, Close.
+The Engine abstract class serves as the Base class for the classes defining the actual IO System executing the heavy-load tasks done at Open, Write, Advance, Inquire, Read, Close.
 
 Engine Polymorphism has a two-fold goal:  
 1. Each Engine targets orthogonal ranges of applications (e.g. File Writer, WAN Writer/Reader)

@@ -4,7 +4,7 @@ Engine Polymorphism has a two-fold goal:
 1. Each Engine targets orthogonal ranges of applications (e.g. File Writer, WAN Writer/Reader) using a simple, unified API.
 2. Allow developers to build their own custom system solution based on their particular requirements in the own playground space. Resusable toolkit objects are available inside ADIOS2 for common tasks: bp buffering, transport management, transports, etc.
 
-A class that extends the Engine, must be thought of a solution to a range of IO problems. The best analogy is to think of iterative solvers, each solver is developed for a particular class of A matrices in a **A x = b** linear system of equations, see [Lapack](http://www.netlib.org/lapack/lug/node38.html#tabcomplineq1) routines for example. Similarly, in ADIOS2 each IO Engine should provide a solution to a range of intended IO applications using the core ADIOS2 components (Variable, Attribute, Transform, etc.) and a common API for Write, Advance, Read and Close operations. 
+A class that extends the Engine, must be thought of a solution to a range of IO problems. The best analogy is to think of iterative solvers, each solver is developed for a particular class of A matrices in a **A x = b** linear system of equations, see [Lapack](http://www.netlib.org/lapack/lug/node38.html#tabcomplineq1) routines for example. Similarly, in ADIOS2 each IO Engine should provide a solution to a range of intended IO applications using the core ADIOS2 components (Variable, Attribute, Transform, etc.) and a common API for Write, Advance, Read and Close operations to take full advantage of the polymorphic nature of the Engine class. 
 
 The following solutions exists:
 

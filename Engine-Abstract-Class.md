@@ -8,15 +8,15 @@ A class that extends the Engine, must be thought of a solution to a range of IO 
 
 The following solutions exists:
 
-| IO Application  | ADIOS2 Engine | Description |
-| ----------------|:-------------:| -----:|
-| File       | | |
+| Application     | ADIOS2 Engine | Description |
+| ----------------|:-------------:|:------------|
+| File IO      | | |
 |            | BPFileWriter | output files in bp format |
 |            | ADIOS1Writer | interoperability for writing adios1 bp files | 
 |            | ADIOS1Reader | interoperability for reading adios1 bp files |
 |            | HDF5Writer   | interoperability for writing HDF5 files |
 |            | HDF5Reader   | interoperability for reading HDF5 files |
-| WAN        | | |
+| WAN IO       | | |
 |            | DataManWriter | sending data over the WAN   |
 |            | DataManReader | receiving data over the WAN |
 

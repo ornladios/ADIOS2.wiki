@@ -5,7 +5,7 @@ To enable the Python bindings in ADIOS2, based on [PyBind11](http://pybind11.rea
 2. **Minimum requirements:**  
     * Python 2.7 and above.
     * Corresponding NumPy for the Python version used for the build  
-    * If MPI is enabled, then a the python being used will also require mpi4py to be installed.
+    * If MPI is enabled, a compatible version of mpi4py needs to be installed.
 
 3. **Running:** if CMake enables Python compilation, an adios2.so library containing the Python modules is generated in the build directory under lib/pythonX.X/site-packages/ 
 

@@ -1,6 +1,6 @@
 Please read this section before building ADIOS2 with CMake on a Supercomputer:  
 
-1.  **Modules with minimum requirements:** make sure the corresponding "module" dependencies are loaded and that minimum requirements are satisfied. Load the latest cmake module as many systems have older cmake versions as default. The same with your build environment, make sure compilers support C++11.  This includes gcc >= 4.8, Intel >= 16, PGI >= 15, as well as many others.
+1.  **Modules with minimum requirements:** make sure the corresponding "module" dependencies are loaded and that minimum requirements are satisfied. Load the latest cmake module as many systems have older cmake versions as default. The same with your build environment, make sure compilers support C++11.  This includes gcc >= 4.8, Intel >= 15, PGI >= 15, as well as many others.
 
 1.  **Optimization flags:** for actual performance tests and operations, it is recommended to set -DCMAKE_BUILD_TYPE=Release is explicitly enabled so CMake can turn on appropriate optimization flags. 
 

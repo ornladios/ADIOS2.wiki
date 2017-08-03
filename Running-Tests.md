@@ -2,7 +2,7 @@ ADIOS2 uses (googletest)[https://github.com/google/googletest] to enable automat
 To run tests just type after building with make:
 
 ``` ctest ```    
-or
+or  
 ``` make test```
 
 ```

@@ -8,8 +8,8 @@
     2.1 [Building and Installing with CMake](https://github.com/ornladios/ADIOS2/wiki/Building-and-installing-with-CMake)  
     2.2 [Building on HPC Systems](https://github.com/ornladios/ADIOS2/wiki/Building-on-HPC-Systems)      
     2.3 [Building Dynamic Python Bindings](https://github.com/ornladios/ADIOS2/wiki/Building-Dynamic-Python-Bindings)  
-    2.4 [Tests]()  
-    2.5 [Examples]()
+    2.4 [Running Tests](https://github.com/ornladios/ADIOS2/wiki/Running-Tests)  
+    2.5 [Running Examples](https://github.com/ornladios/ADIOS2/wiki/Running-Examples)
     
 3. ADIOS2 Core Classes  
     3.1 [Hello ADIOS2 Write Example](https://github.com/ornladios/ADIOS2/wiki/Hello-ADIOS2-Write-Example)  

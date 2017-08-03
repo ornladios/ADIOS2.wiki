@@ -2,8 +2,10 @@ ADIOS2 uses (googletest)[https://github.com/google/googletest] to enable automat
 To run tests just type after building with make:
 
 ``` ctest ```    
-or  
+  or  
 ``` make test```
+
+The following screen will appear providing information on the status of each finalized test:
 
 ```
 Test project /home/wfg/workspace/build
@@ -25,3 +27,4 @@ Test project /home/wfg/workspace/build
 
 Total Test time (real) =   2.04 sec
 ```
+

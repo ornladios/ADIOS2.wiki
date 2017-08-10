@@ -1,4 +1,4 @@
-ADIOS2 uses (googletest)[https://github.com/google/googletest] to enable automatic testing after a CMake build.
+ADIOS2 uses [googletest](https://github.com/google/googletest) to enable automatic testing after a CMake build.
 To run tests just type after building with make:
 
 ``` ctest ```    

@@ -7,7 +7,8 @@ Each IO object creates a set of Variable objects with a unique name using the [I
 Currently, only primitive types used in HPC applications are supported in ADIOS2 with plans to extend to plain-old-data (POD) struct data types. Therefore, acceptable values for T in Variable&lt;T&gt; are:
 
 ```c++
-char  
+char
+signed char  
 unsigned char  
 short  
 unsigned short  

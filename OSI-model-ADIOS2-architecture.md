@@ -16,11 +16,45 @@ Original source: [Cisco](https://blogs.cisco.com/cloud/an-osi-model-for-cloud)
 adios2
 │   
 │
-└───public (replace core)
+└─── public (replaces core, OSI layer 7 application)   
 │   
-└───private
-    │   
-    └─── engine
-    │   
-    └─── transform
+└─── engine (same)
+│   
+└─── transform (same)
+│   
+└─── presentation (OSI layer 6)
+│    │   
+│    └─── format
+│    │    │   
+│    │    └─── bp1
+│    │    └─── bp2
+│    |
+│    └─── analytics (can be treated as collective transforms)
+│         │   
+│         └─── vis (vtk-m)
+│         └─── pca
+│         └─── SVD 
+│
+│
+└─── session (instead of calling it TransportMan, OSI layer 5)
+│    │   
+│    └─── fileSession
+│    |
+│    └─── dataMan
+│    |
+│    └─── dataspaces
+|
+|
+└─── transport (same, OSI layer 4)
+|    │   
+│    └─── file (POSIX, stdio, fstream, ...)
+│    └─── wan (libZmq, ... )
+│    └─── shmem (SystemV, mmap, ... )
+│    └─── rdma (ibverbs, nvlink, ... )
+|
+|
+└─── interop (same, OSI layers 6,5,4)
+     │   
+     └─── adios1
+     └─── hdf5
 ```

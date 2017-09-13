@@ -12,4 +12,15 @@ Original source: [Cisco](https://blogs.cisco.com/cloud/an-osi-model-for-cloud)
 
 
 # ADIOS2 architecture proposed amendments:
-
+```
+adios2
+│   
+│
+└───public (replace core)
+│   
+└───private
+    │   
+    └─── engine
+    │   
+    └─── transform
+```

@@ -1,4 +1,4 @@
-# Open Systems Interconnect (OSI) model references:  
+# Open Systems Interconnect (OSI) model, ISO/IEC 7498-1 standard references:  
 
   * [ISO standard](https://www.iso.org/standard/20269.html)
   * [Microsoft](https://support.microsoft.com/en-us/help/103884/the-osi-model-s-seven-layers-defined-and-functions-explained)  
@@ -19,14 +19,14 @@ adios2
 │
 └─── public (replaces core, OSI layer 7 application)   
 │   
-└─── engine (OSI layers 7,6,5,4)
+└─── engine (OSI layers 7 -> public API, system of layers 6,5,4 -> protected, private)
 │   
 └─── presentation (OSI layer 6)
 |    |
 |    │   
 |    └─── transform (same)
 |    |    │   
-│    │    └─── compression (bzip2, zfp)    
+│    │    └─── compression (bzip2, zfp, szip, ...)    
 |    |    └─── vis   
 │    │   
 │    └─── format
@@ -41,7 +41,7 @@ adios2
 │         └─── SVD 
 │
 │
-└─── session (same as TransportMan, OSI layer 5)
+└─── session (renaming TransportMan, OSI layer 5)
 │    │   
 │    └─── fileSession
 │    |

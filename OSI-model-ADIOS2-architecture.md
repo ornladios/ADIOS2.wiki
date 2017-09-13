@@ -8,7 +8,7 @@
   
 ![](https://alln-extcloud-storage.cisco.com/ciscoblogs/osi-550x425.gif)
 
-OSI Model 7 layers, Ref: Cisco
+Original source: [Cisco](https://blogs.cisco.com/cloud/an-osi-model-for-cloud)
 
 
 # ADIOS2 architecture proposed amendments:

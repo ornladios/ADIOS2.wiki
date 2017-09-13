@@ -1,4 +1,4 @@
-#Open Systems Interconnect (OSI) model references:  
+# Open Systems Interconnect (OSI) model references:  
 
   * [ISO standard](https://www.iso.org/standard/20269.html)
   * [Microsoft](https://support.microsoft.com/en-us/help/103884/the-osi-model-s-seven-layers-defined-and-functions-explained)  
@@ -11,5 +11,5 @@
 OSI Model 7 layers, Ref: Cisco
 
 
-#ADIOS2 architecture proposed amendments:
+# ADIOS2 architecture proposed amendments:
 

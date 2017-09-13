@@ -47,9 +47,9 @@ adios2
 │    |
 │    └─── dataMan
 │    |
-│    └─── staging
+│    └─── dataSpaces
 |    |
-│    └─── staging
+│    └─── sst
 |
 └─── transport (same, OSI layer 4)
 |    │   

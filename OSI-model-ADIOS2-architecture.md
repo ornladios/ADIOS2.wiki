@@ -1,4 +1,4 @@
-Open Systems Interconnect (OSI) model references:  
+#Open Systems Interconnect (OSI) model references:  
 
   * [ISO standard](https://www.iso.org/standard/20269.html)
   * [Microsoft](https://support.microsoft.com/en-us/help/103884/the-osi-model-s-seven-layers-defined-and-functions-explained)  
@@ -6,8 +6,10 @@ Open Systems Interconnect (OSI) model references:
   * [Oracle](https://docs.oracle.com/cd/E18283_01/network.112/e10836/layers.htm)
   * [IEEE 1983 paper](http://ieeexplore.ieee.org/document/1457043/)
   
-[OSI Model 7 layers, Ref: Cisco](https://alln-extcloud-storage.cisco.com/ciscoblogs/osi-550x425.gif)
+![](https://alln-extcloud-storage.cisco.com/ciscoblogs/osi-550x425.gif)
+
+OSI Model 7 layers, Ref: Cisco
 
 
-ADIOS2 architecture amendments:
+#ADIOS2 architecture proposed amendments:
 

@@ -11,15 +11,15 @@
 Original source: [Cisco](https://blogs.cisco.com/cloud/an-osi-model-for-cloud)
 
 
-# ADIOS2 architecture proposed amendments:  
+# ADIOS2 architecture proposed amendments to comply with the OSI model standard:  
 
 ```
 adios2
 │   
 │
-└─── public (replaces core, OSI layer 7 application)   
+└─── public (rename core, OSI layer 7 application) 
 │   
-└─── engine (OSI layers 7 -> public API, system of layers 6,5,4 -> protected, private)
+└─── engine (layer 7 -> public, system layers 6,5,4 -> protected, private)
 │   
 └─── presentation (OSI layer 6)
 |    |
@@ -47,8 +47,9 @@ adios2
 │    |
 │    └─── dataMan
 │    |
-│    └─── dataspaces
-|
+│    └─── staging
+|    |
+│    └─── staging
 |
 └─── transport (same, OSI layer 4)
 |    │   

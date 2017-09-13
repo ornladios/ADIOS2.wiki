@@ -11,32 +11,37 @@
 Original source: [Cisco](https://blogs.cisco.com/cloud/an-osi-model-for-cloud)
 
 
-# ADIOS2 architecture proposed amendments:
+# ADIOS2 architecture proposed amendments:  
+
 ```
 adios2
 │   
 │
 └─── public (replaces core, OSI layer 7 application)   
 │   
-└─── engine (same)
-│   
-└─── transform (same)
+└─── engine (OSI layers 7,6,5,4)
 │   
 └─── presentation (OSI layer 6)
+|    |
+|    │   
+|    └─── transform (same)
+|    |    │   
+│    │    └─── compression (bzip2, zfp)    
+|    |    └─── vis   
 │    │   
 │    └─── format
 │    │    │   
 │    │    └─── bp1
 │    │    └─── bp2
 │    |
-│    └─── analytics (can be treated as collective transforms)
+│    └─── analytics (can be treated as managing collective transforms)
 │         │   
-│         └─── vis (vtk-m)
+│         └─── visVTKm (from hackathon)
 │         └─── pca
 │         └─── SVD 
 │
 │
-└─── session (instead of calling it TransportMan, OSI layer 5)
+└─── session (same as TransportMan, OSI layer 5)
 │    │   
 │    └─── fileSession
 │    |

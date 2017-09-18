@@ -11,7 +11,7 @@
 Original source: [Cisco](https://blogs.cisco.com/cloud/an-osi-model-for-cloud)
 
 
-# ADIOS2 architecture proposed amendments to comply with the OSI model standard:  
+# ADIOS2 code organization structure proposed amendments to comply with the OSI model standard:  
 
 ```
 adios2

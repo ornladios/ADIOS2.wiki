@@ -1,5 +1,4 @@
 Welcome to the ADIOS2 wiki!  
-This wiki provides a quick introduction to ADIOS2, Release Notes and User Guide, as well as Developers' Guidelines for contributing on GitHub. A more detailed Developers' Guide is under progress.
 
 **Contents:**
 

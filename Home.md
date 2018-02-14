@@ -1,6 +1,9 @@
 Welcome to the ADIOS2 wiki!  
 
-**Contents:**
+# Releases and Documentation:
+   The latest [User Guide](http://adios2-adaptable-io-system-version-2.readthedocs.io/en/latest/index.html) is hosted at readthedocs
+   - [v2.0.0 alpha June 30th, 2017](https://github.com/ornladios/ADIOS2/releases/tag/v2.0.0): [Release Notes](https://github.com/ornladios/ADIOS2/releases/tag/v2.0.0)
+   - [v2.1.0 beta December 31st, 2017](https://github.com/ornladios/ADIOS2/releases/tag/v2.1.0): [Release Notes](https://github.com/ornladios/ADIOS2/releases/tag/v2.1.0)
 
 # Quick Start for the Impatient
    - [Building and Installing with CMake](https://github.com/ornladios/ADIOS2/wiki/Building-and-installing-with-CMake)
@@ -8,11 +11,6 @@ Welcome to the ADIOS2 wiki!
    - Hello ADIOS2 Read
    - Language Bindings: Python, Futures: C and Fortran
    - [Generating Doxygen API Documentation](https://github.com/ornladios/ADIOS2/wiki/Generating-Doxygen-API-documentation)
-
-# Releases and Documentation:
-   The latest [User Guide](http://adios2-adaptable-io-system-version-2.readthedocs.io/en/latest/index.html) is hosted at readthedocs
-   - [v2.0.0 alpha June 30th, 2017](https://github.com/ornladios/ADIOS2/releases/tag/v2.0.0): [Release Notes](https://github.com/ornladios/ADIOS2/releases/tag/v2.0.0)
-   - [v2.1.0 beta December 31st, 2017](https://github.com/ornladios/ADIOS2/releases/tag/v2.1.0): [Release Notes](https://github.com/ornladios/ADIOS2/releases/tag/v2.1.0)
 
 # Contributing to ADIOS2
 

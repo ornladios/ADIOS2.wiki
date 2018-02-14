@@ -1,4 +1,4 @@
-Welcome to the ADIOS2 wiki!  
+Welcome to the ADIOS2 wiki!
 
 # Releases and Documentation:
    The latest [User Guide](http://adios2-adaptable-io-system-version-2.readthedocs.io/en/latest/index.html) is hosted at readthedocs

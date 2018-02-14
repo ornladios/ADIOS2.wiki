@@ -7,9 +7,7 @@ Welcome to the ADIOS2 wiki!
 
 # Quick Start for the Impatient
    - [Building and Installing with CMake](https://github.com/ornladios/ADIOS2/wiki/Building-and-installing-with-CMake)
-   - [Hello ADIOS2 Write Example](https://github.com/ornladios/ADIOS2/wiki/Hello-ADIOS2-Write-Example)
-   - Hello ADIOS2 Read
-   - Language Bindings: Python, Futures: C and Fortran
+   - [Hello ADIOS2 Write Read Example](https://github.com/ornladios/ADIOS2/wiki/Hello-ADIOS2-Write-Read-Example)
    - [Generating Doxygen API Documentation](https://github.com/ornladios/ADIOS2/wiki/Generating-Doxygen-API-documentation)
 
 # Contributing to ADIOS2

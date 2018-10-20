@@ -1,7 +1,7 @@
 Welcome to the ADIOS2 wiki!
 
 # Releases and Documentation:
-   The latest [User Guide is hosted at readthedocs](https://adios2-adaptable-io-system-version-2.readthedocs.io)
+   The latest [User Guide is hosted at readthedocs](https://adios2.readthedocs.io)
    - [v2.0.0 alpha June 30th, 2017](https://github.com/ornladios/ADIOS2/releases/tag/v2.0.0): [Release Notes](https://github.com/ornladios/ADIOS2/releases/tag/v2.0.0)
    - [v2.1.0 beta December 31st, 2017](https://github.com/ornladios/ADIOS2/releases/tag/v2.1.0): [Release Notes](https://github.com/ornladios/ADIOS2/releases/tag/v2.1.0)
 
